@@ -8,101 +8,101 @@ body:
   hash: sha256:7c8c134d79fa2c27e19df6a532b2a9ab757c2d7fd07c366da97dea4ad7a5317f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 五燈會元續略卷第二下, id: KR6q0013_X_002b-juan-start, juan_n: 002b, jhead: 五燈會元續略卷第二下}
-  - {type: 其他, offset: 11, content: 南嶽下二十世, id: KR6q0013_X_002b-mulu-1, level: '2'}
-  - {type: 其他, offset: 17, content: 徑山端禪師法嗣, id: KR6q0013_X_002b-mulu-2, level: '3'}
-  - {type: 其他, offset: 24, content: 杭州靈隱性原慧明禪師, id: KR6q0013_X_002b-mulu-3, level: '4'}
-  - {type: 其他, offset: 409, content: 海鹽州天寧楚石梵琦禪師, id: KR6q0013_X_002b-mulu-4, level: '4'}
-  - {type: 其他, offset: 1819, content: 杭州徑山愚菴智及禪師, id: KR6q0013_X_002b-mulu-5, level: '4'}
-  - {type: 其他, offset: 3003, content: 蘇州府萬壽寺行中至仁禪師, id: KR6q0013_X_002b-mulu-6, level: '4'}
-  - {type: 其他, offset: 3113, content: 紹興府天衣天鏡元瀞禪師, id: KR6q0013_X_002b-mulu-7, level: '4'}
-  - {type: 其他, offset: 3275, content: 台州國清夢堂曇噩禪師, id: KR6q0013_X_002b-mulu-8, level: '4'}
-  - {type: 其他, offset: 3470, content: 杭州府徑山古鼎祖銘禪師, id: KR6q0013_X_002b-mulu-9, level: '4'}
-  - {type: 其他, offset: 3742, content: 杭州靈隱竹泉法林禪師, id: KR6q0013_X_002b-mulu-10, level: '4'}
-  - {type: 其他, offset: 4087, content: 杭州徑山復原福報禪師, id: KR6q0013_X_002b-mulu-11, level: '4'}
-  - {type: 其他, offset: 4349, content: 仰山熈禪師法嗣, id: KR6q0013_X_002b-mulu-12, level: '3'}
-  - {type: 其他, offset: 4356, content: 金陵龍翔笑隱大訢禪師, id: KR6q0013_X_002b-mulu-13, level: '4'}
-  - {type: 其他, offset: 4984, content: 金陵保寧仲方天倫禪師, id: KR6q0013_X_002b-mulu-14, level: '4'}
-  - {type: 其他, offset: 5206, content: 杭州中天竺一關正逵禪師, id: KR6q0013_X_002b-mulu-15, level: '4'}
-  - {type: 其他, offset: 5420, content: 明州育王石室祖瑛禪師, id: KR6q0013_X_002b-mulu-16, level: '4'}
-  - {type: 其他, offset: 5530, content: 嘉興府祥符寺梅屋念常禪師, id: KR6q0013_X_002b-mulu-17, level: '4'}
-  - {type: 其他, offset: 5657, content: 靈隱誾禪師法嗣, id: KR6q0013_X_002b-mulu-18, level: '3'}
-  - {type: 其他, offset: 5664, content: 江州東林無外宗廓禪師, id: KR6q0013_X_002b-mulu-19, level: '4'}
-  - {type: 其他, offset: 5738, content: 皷山凝禪師法嗣, id: KR6q0013_X_002b-mulu-20, level: '3'}
-  - {type: 其他, offset: 5745, content: 蒙山異禪師, id: KR6q0013_X_002b-mulu-21, level: '4'}
-  - {type: 其他, offset: 6146, content: 金牛真禪師法嗣, id: KR6q0013_X_002b-mulu-22, level: '3'}
-  - {type: 其他, offset: 6153, content: 舒州太湖無用寬禪師, id: KR6q0013_X_002b-mulu-23, level: '4'}
-  - {type: 其他, offset: 6308, content: 慶壽璋禪師法嗣, id: KR6q0013_X_002b-mulu-24, level: '3'}
-  - {type: 其他, offset: 6315, content: 燕京慶壽寺海雲印簡禪師, id: KR6q0013_X_002b-mulu-25, level: '4'}
-  - {type: 其他, offset: 6620, content: 南嶽下二十一世, id: KR6q0013_X_002b-mulu-26, level: '2'}
-  - {type: 其他, offset: 6627, content: 萬壽仁禪師法嗣, id: KR6q0013_X_002b-mulu-27, level: '3'}
-  - {type: 其他, offset: 6634, content: 杭州徑山南石文琇禪師, id: KR6q0013_X_002b-mulu-28, level: '4'}
-  - {type: 其他, offset: 7013, content: 徑山銘禪師法嗣, id: KR6q0013_X_002b-mulu-29, level: '3'}
-  - {type: 其他, offset: 7020, content: 喜興府天寧西白力金禪師, id: KR6q0013_X_002b-mulu-30, level: '4'}
-  - {type: 其他, offset: 7223, content: 杭州徑山象源仁淑禪師, id: KR6q0013_X_002b-mulu-31, level: '4'}
-  - {type: 其他, offset: 7255, content: 龍翔訴禪師法嗣, id: KR6q0013_X_002b-mulu-32, level: '3'}
-  - {type: 其他, offset: 7262, content: 南京天界覺原慧曇禪師, id: KR6q0013_X_002b-mulu-33, level: '4'}
-  - {type: 其他, offset: 7906, content: 南京天界寺季譚宗泐禪師, id: KR6q0013_X_002b-mulu-34, level: '4'}
-  - {type: 其他, offset: 8258, content: 九江府圓通約之崇󱚉禪師, id: KR6q0013_X_002b-mulu-35, level: '4'}
-  - {type: 其他, offset: 8427, content: 杭州靈隱用貞輔良禪師, id: KR6q0013_X_002b-mulu-36, level: '4'}
-  - {type: 其他, offset: 8611, content: 紹興府寶相寺清遠懷渭禪師, id: KR6q0013_X_002b-mulu-37, level: '4'}
-  - {type: 其他, offset: 8897, content: 竺田霖禪師法嗣, id: KR6q0013_X_002b-mulu-38, level: '3'}
-  - {type: 其他, offset: 8904, content: 安吉州道場孤峰明德禪師, id: KR6q0013_X_002b-mulu-39, level: '4'}
-  - {type: 其他, offset: 9196, content: 天池信禪師法嗣, id: KR6q0013_X_002b-mulu-40, level: '3'}
-  - {type: 其他, offset: 9203, content: 杭州大慈止巖成禪師, id: KR6q0013_X_002b-mulu-41, level: '4'}
-  - {type: 其他, offset: 9377, content: 建寧府天寶山鐵關法樞禪師, id: KR6q0013_X_002b-mulu-42, level: '4'}
-  - {type: 其他, offset: 9653, content: 蒙山異禪師法嗣, id: KR6q0013_X_002b-mulu-43, level: '3'}
-  - {type: 其他, offset: 9660, content: 鐵山瓊禪師, id: KR6q0013_X_002b-mulu-44, level: '4'}
-  - {type: 其他, offset: 10093, content: 無能教禪師法嗣, id: KR6q0013_X_002b-mulu-45, level: '3'}
-  - {type: 其他, offset: 10100, content: 西湖妙果竺源水盛禪師, id: KR6q0013_X_002b-mulu-46, level: '4'}
-  - {type: 其他, offset: 10245, content: 無用寬禪師法嗣, id: KR6q0013_X_002b-mulu-47, level: '3'}
-  - {type: 其他, offset: 10252, content: 重慶府縉雲山如海真禪師, id: KR6q0013_X_002b-mulu-48, level: '4'}
-  - {type: 其他, offset: 10365, content: 常州龍池一源永寧禪師, id: KR6q0013_X_002b-mulu-49, level: '4'}
-  - {type: 其他, offset: 10677, content: 南嶽下二十二世, id: KR6q0013_X_002b-mulu-50, level: '2'}
-  - {type: 其他, offset: 10684, content: 雙林誾禪師法嗣, id: KR6q0013_X_002b-mulu-51, level: '3'}
-  - {type: 其他, offset: 10691, content: 杭州徑山月江宗淨禪師, id: KR6q0013_X_002b-mulu-52, level: '4'}
-  - {type: 其他, offset: 10774, content: 天界曇禪師法嗣, id: KR6q0013_X_002b-mulu-53, level: '3'}
-  - {type: 其他, offset: 10781, content: 南京靈谷定巖淨戒禪師, id: KR6q0013_X_002b-mulu-54, level: '4'}
-  - {type: 其他, offset: 10836, content: 大慈成禪師法嗣, id: KR6q0013_X_002b-mulu-55, level: '3'}
-  - {type: 其他, offset: 10843, content: 衢州烏石山傑峰世愚禪師, id: KR6q0013_X_002b-mulu-56, level: '4'}
-  - {type: 其他, offset: 12141, content: 天寶樞禪師法嗣, id: KR6q0013_X_002b-mulu-57, level: '3'}
-  - {type: 其他, offset: 12148, content: 福州雪峰逆川智順禪師, id: KR6q0013_X_002b-mulu-58, level: '4'}
-  - {type: 其他, offset: 12509, content: 鐵山瓊禪師法嗣, id: KR6q0013_X_002b-mulu-59, level: '3'}
-  - {type: 其他, offset: 12516, content: 汝州香山無聞聦禪師, id: KR6q0013_X_002b-mulu-60, level: '4'}
-  - {type: 其他, offset: 13019, content: 晉雲真禪師法嗣, id: KR6q0013_X_002b-mulu-61, level: '3'}
-  - {type: 其他, offset: 13026, content: 代州五臺靈鷲碧峰寶金禪師, id: KR6q0013_X_002b-mulu-62, level: '4'}
-  - {type: 其他, offset: 13585, content: 南嶽下二十三世, id: KR6q0013_X_002b-mulu-63, level: '2'}
-  - {type: 其他, offset: 13592, content: 淨慈聯禪師法嗣, id: KR6q0013_X_002b-mulu-64, level: '3'}
-  - {type: 其他, offset: 13599, content: 杭州慈光寺立中成禪師, id: KR6q0013_X_002b-mulu-65, level: '4'}
-  - {type: 其他, offset: 13666, content: 烏石愚禪師法嗣, id: KR6q0013_X_002b-mulu-66, level: '3'}
-  - {type: 其他, offset: 13673, content: 南京靈谷寺無涯非幻禪師, id: KR6q0013_X_002b-mulu-67, level: '4'}
-  - {type: 其他, offset: 13846, content: 羅陽三峰寺太初啟原禪師, id: KR6q0013_X_002b-mulu-68, level: '4'}
-  - {type: 其他, offset: 13916, content: 禪門達者不出於世與世出而未詳法嗣, id: KR6q0013_X_002b-mulu-69, level: '2'}
-  - {type: 其他, offset: 13935, content: 青州佛覺禪師, id: KR6q0013_X_002b-mulu-70, level: '3'}
-  - {type: 其他, offset: 14031, content: 圓通善國師, id: KR6q0013_X_002b-mulu-71, level: '3'}
-  - {type: 其他, offset: 14488, content: 燕京慶壽玄悟玉禪師, id: KR6q0013_X_002b-mulu-72, level: '3'}
-  - {type: 其他, offset: 14645, content: 黃山趙文孺居士, id: KR6q0013_X_002b-mulu-73, level: '3'}
-  - {type: 其他, offset: 14691, content: 高郵定禪師, id: KR6q0013_X_002b-mulu-74, level: '3'}
-  - {type: 其他, offset: 14747, content: 鄭州普照寶禪師, id: KR6q0013_X_002b-mulu-75, level: '3'}
-  - {type: 其他, offset: 14825, content: 杭州徑山雲菴慶禪師, id: KR6q0013_X_002b-mulu-76, level: '3'}
-  - {type: 其他, offset: 14892, content: 竹林巨川海禪師, id: KR6q0013_X_002b-mulu-77, level: '3'}
-  - {type: 其他, offset: 14931, content: 燕京慶壽寺虗明教亨禪師, id: KR6q0013_X_002b-mulu-78, level: '3'}
-  - {type: 其他, offset: 15168, content: 鎮府嘉山來禪師, id: KR6q0013_X_002b-mulu-79, level: '3'}
-  - {type: 其他, offset: 15213, content: 玉溪通玄菴圓通禪師, id: KR6q0013_X_002b-mulu-80, level: '3'}
-  - {type: 其他, offset: 15383, content: 五臺鐵勤院子範慧洪大師, id: KR6q0013_X_002b-mulu-81, level: '3'}
-  - {type: 其他, offset: 15457, content: 建寧府獎山慧空元模禪師, id: KR6q0013_X_002b-mulu-82, level: '3'}
-  - {type: 其他, offset: 15730, content: 鄭州普照寺佛光道悟禪師, id: KR6q0013_X_002b-mulu-83, level: '3'}
-  - {type: 其他, offset: 15908, content: 杭州靈隱普覺淳朋禪師, id: KR6q0013_X_002b-mulu-84, level: '3'}
-  - {type: 其他, offset: 15996, content: 九峰壽首座, id: KR6q0013_X_002b-mulu-85, level: '3'}
-  - {type: 其他, offset: 16035, content: 天台上雲峰無盡祖燈禪師, id: KR6q0013_X_002b-mulu-86, level: '3'}
-  - {type: 其他, offset: 16305, content: 杭州仙林寺雪庭禪師, id: KR6q0013_X_002b-mulu-87, level: '3'}
-  - {type: 其他, offset: 16700, content: 少林匾囤無空悟頓禪師, id: KR6q0013_X_002b-mulu-88, level: '3'}
-  - {type: 其他, offset: 16901, content: 金陵永寧古淵清禪師, id: KR6q0013_X_002b-mulu-89, level: '3'}
-  - {type: 其他, offset: 16957, content: 伏牛無礙明理禪師, id: KR6q0013_X_002b-mulu-90, level: '3'}
-  - {type: 其他, offset: 17190, content: 杭州府雲棲蓮池袾宏大師, id: KR6q0013_X_002b-mulu-91, level: '3'}
-  - {type: 其他, offset: 17838, content: 達觀真可紫柏大師, id: KR6q0013_X_002b-mulu-92, level: '3'}
-  - {type: 其他, offset: 18153, content: 光州黃檗無念深有禪師, id: KR6q0013_X_002b-mulu-93, level: '3'}
-  - {type: 其他, offset: 18806, content: 夔州白馬寺儀峰方彖禪師, id: KR6q0013_X_002b-mulu-94, level: '3'}
-  - {type: 其他, offset: 19011, content: 廣信府鵞湖養菴心禪師, id: KR6q0013_X_002b-mulu-95, level: '3'}
+  - {type: 'cbeta:mulu', offset: 11, content: 南嶽下二十世, id: KR6q0013_X_002b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17, content: 徑山端禪師法嗣, id: KR6q0013_X_002b-mulu-2, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 24, content: 杭州靈隱性原慧明禪師, id: KR6q0013_X_002b-mulu-3, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 409, content: 海鹽州天寧楚石梵琦禪師, id: KR6q0013_X_002b-mulu-4, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1819, content: 杭州徑山愚菴智及禪師, id: KR6q0013_X_002b-mulu-5, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3003, content: 蘇州府萬壽寺行中至仁禪師, id: KR6q0013_X_002b-mulu-6, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3113, content: 紹興府天衣天鏡元瀞禪師, id: KR6q0013_X_002b-mulu-7, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3275, content: 台州國清夢堂曇噩禪師, id: KR6q0013_X_002b-mulu-8, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3470, content: 杭州府徑山古鼎祖銘禪師, id: KR6q0013_X_002b-mulu-9, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3742, content: 杭州靈隱竹泉法林禪師, id: KR6q0013_X_002b-mulu-10, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4087, content: 杭州徑山復原福報禪師, id: KR6q0013_X_002b-mulu-11, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4349, content: 仰山熈禪師法嗣, id: KR6q0013_X_002b-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4356, content: 金陵龍翔笑隱大訢禪師, id: KR6q0013_X_002b-mulu-13, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4984, content: 金陵保寧仲方天倫禪師, id: KR6q0013_X_002b-mulu-14, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5206, content: 杭州中天竺一關正逵禪師, id: KR6q0013_X_002b-mulu-15, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5420, content: 明州育王石室祖瑛禪師, id: KR6q0013_X_002b-mulu-16, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5530, content: 嘉興府祥符寺梅屋念常禪師, id: KR6q0013_X_002b-mulu-17, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5657, content: 靈隱誾禪師法嗣, id: KR6q0013_X_002b-mulu-18, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5664, content: 江州東林無外宗廓禪師, id: KR6q0013_X_002b-mulu-19, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5738, content: 皷山凝禪師法嗣, id: KR6q0013_X_002b-mulu-20, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5745, content: 蒙山異禪師, id: KR6q0013_X_002b-mulu-21, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6146, content: 金牛真禪師法嗣, id: KR6q0013_X_002b-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6153, content: 舒州太湖無用寬禪師, id: KR6q0013_X_002b-mulu-23, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6308, content: 慶壽璋禪師法嗣, id: KR6q0013_X_002b-mulu-24, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6315, content: 燕京慶壽寺海雲印簡禪師, id: KR6q0013_X_002b-mulu-25, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6620, content: 南嶽下二十一世, id: KR6q0013_X_002b-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6627, content: 萬壽仁禪師法嗣, id: KR6q0013_X_002b-mulu-27, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6634, content: 杭州徑山南石文琇禪師, id: KR6q0013_X_002b-mulu-28, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7013, content: 徑山銘禪師法嗣, id: KR6q0013_X_002b-mulu-29, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7020, content: 喜興府天寧西白力金禪師, id: KR6q0013_X_002b-mulu-30, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7223, content: 杭州徑山象源仁淑禪師, id: KR6q0013_X_002b-mulu-31, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7255, content: 龍翔訴禪師法嗣, id: KR6q0013_X_002b-mulu-32, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7262, content: 南京天界覺原慧曇禪師, id: KR6q0013_X_002b-mulu-33, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7906, content: 南京天界寺季譚宗泐禪師, id: KR6q0013_X_002b-mulu-34, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8258, content: 九江府圓通約之崇󱚉禪師, id: KR6q0013_X_002b-mulu-35, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8427, content: 杭州靈隱用貞輔良禪師, id: KR6q0013_X_002b-mulu-36, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8611, content: 紹興府寶相寺清遠懷渭禪師, id: KR6q0013_X_002b-mulu-37, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8897, content: 竺田霖禪師法嗣, id: KR6q0013_X_002b-mulu-38, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8904, content: 安吉州道場孤峰明德禪師, id: KR6q0013_X_002b-mulu-39, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9196, content: 天池信禪師法嗣, id: KR6q0013_X_002b-mulu-40, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9203, content: 杭州大慈止巖成禪師, id: KR6q0013_X_002b-mulu-41, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9377, content: 建寧府天寶山鐵關法樞禪師, id: KR6q0013_X_002b-mulu-42, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9653, content: 蒙山異禪師法嗣, id: KR6q0013_X_002b-mulu-43, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9660, content: 鐵山瓊禪師, id: KR6q0013_X_002b-mulu-44, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10093, content: 無能教禪師法嗣, id: KR6q0013_X_002b-mulu-45, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10100, content: 西湖妙果竺源水盛禪師, id: KR6q0013_X_002b-mulu-46, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10245, content: 無用寬禪師法嗣, id: KR6q0013_X_002b-mulu-47, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10252, content: 重慶府縉雲山如海真禪師, id: KR6q0013_X_002b-mulu-48, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10365, content: 常州龍池一源永寧禪師, id: KR6q0013_X_002b-mulu-49, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10677, content: 南嶽下二十二世, id: KR6q0013_X_002b-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10684, content: 雙林誾禪師法嗣, id: KR6q0013_X_002b-mulu-51, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10691, content: 杭州徑山月江宗淨禪師, id: KR6q0013_X_002b-mulu-52, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10774, content: 天界曇禪師法嗣, id: KR6q0013_X_002b-mulu-53, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10781, content: 南京靈谷定巖淨戒禪師, id: KR6q0013_X_002b-mulu-54, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10836, content: 大慈成禪師法嗣, id: KR6q0013_X_002b-mulu-55, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10843, content: 衢州烏石山傑峰世愚禪師, id: KR6q0013_X_002b-mulu-56, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12141, content: 天寶樞禪師法嗣, id: KR6q0013_X_002b-mulu-57, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12148, content: 福州雪峰逆川智順禪師, id: KR6q0013_X_002b-mulu-58, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12509, content: 鐵山瓊禪師法嗣, id: KR6q0013_X_002b-mulu-59, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12516, content: 汝州香山無聞聦禪師, id: KR6q0013_X_002b-mulu-60, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13019, content: 晉雲真禪師法嗣, id: KR6q0013_X_002b-mulu-61, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13026, content: 代州五臺靈鷲碧峰寶金禪師, id: KR6q0013_X_002b-mulu-62, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13585, content: 南嶽下二十三世, id: KR6q0013_X_002b-mulu-63, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13592, content: 淨慈聯禪師法嗣, id: KR6q0013_X_002b-mulu-64, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13599, content: 杭州慈光寺立中成禪師, id: KR6q0013_X_002b-mulu-65, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13666, content: 烏石愚禪師法嗣, id: KR6q0013_X_002b-mulu-66, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13673, content: 南京靈谷寺無涯非幻禪師, id: KR6q0013_X_002b-mulu-67, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13846, content: 羅陽三峰寺太初啟原禪師, id: KR6q0013_X_002b-mulu-68, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13916, content: 禪門達者不出於世與世出而未詳法嗣, id: KR6q0013_X_002b-mulu-69, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13935, content: 青州佛覺禪師, id: KR6q0013_X_002b-mulu-70, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14031, content: 圓通善國師, id: KR6q0013_X_002b-mulu-71, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14488, content: 燕京慶壽玄悟玉禪師, id: KR6q0013_X_002b-mulu-72, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14645, content: 黃山趙文孺居士, id: KR6q0013_X_002b-mulu-73, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14691, content: 高郵定禪師, id: KR6q0013_X_002b-mulu-74, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14747, content: 鄭州普照寶禪師, id: KR6q0013_X_002b-mulu-75, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14825, content: 杭州徑山雲菴慶禪師, id: KR6q0013_X_002b-mulu-76, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14892, content: 竹林巨川海禪師, id: KR6q0013_X_002b-mulu-77, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14931, content: 燕京慶壽寺虗明教亨禪師, id: KR6q0013_X_002b-mulu-78, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15168, content: 鎮府嘉山來禪師, id: KR6q0013_X_002b-mulu-79, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15213, content: 玉溪通玄菴圓通禪師, id: KR6q0013_X_002b-mulu-80, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15383, content: 五臺鐵勤院子範慧洪大師, id: KR6q0013_X_002b-mulu-81, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15457, content: 建寧府獎山慧空元模禪師, id: KR6q0013_X_002b-mulu-82, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15730, content: 鄭州普照寺佛光道悟禪師, id: KR6q0013_X_002b-mulu-83, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15908, content: 杭州靈隱普覺淳朋禪師, id: KR6q0013_X_002b-mulu-84, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15996, content: 九峰壽首座, id: KR6q0013_X_002b-mulu-85, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16035, content: 天台上雲峰無盡祖燈禪師, id: KR6q0013_X_002b-mulu-86, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16305, content: 杭州仙林寺雪庭禪師, id: KR6q0013_X_002b-mulu-87, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16700, content: 少林匾囤無空悟頓禪師, id: KR6q0013_X_002b-mulu-88, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16901, content: 金陵永寧古淵清禪師, id: KR6q0013_X_002b-mulu-89, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16957, content: 伏牛無礙明理禪師, id: KR6q0013_X_002b-mulu-90, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17190, content: 杭州府雲棲蓮池袾宏大師, id: KR6q0013_X_002b-mulu-91, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17838, content: 達觀真可紫柏大師, id: KR6q0013_X_002b-mulu-92, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18153, content: 光州黃檗無念深有禪師, id: KR6q0013_X_002b-mulu-93, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18806, content: 夔州白馬寺儀峰方彖禪師, id: KR6q0013_X_002b-mulu-94, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19011, content: 廣信府鵞湖養菴心禪師, id: KR6q0013_X_002b-mulu-95, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19309, content: 五燈會元續略卷第二下, id: KR6q0013_X_002b-juan-end, juan_n: 002b, jhead: 五燈會元續略卷第二下}
 metadata:
   title: 五燈會元續略
@@ -112,4 +112,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X80/X80n1566.xml
     old_id: X80n1566
-hash: sha256:f0ebcaa14495522ca0a8f27ffb019c20f1b5d53da7669e582a270a2a3ee54031
+hash: sha256:00ae86f1874f6793ae9beb0481cf03a4ad140c3da9f103e991eac1649ab2a592

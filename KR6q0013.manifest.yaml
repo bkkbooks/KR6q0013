@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6q0013/v1
 canonical_location: https://kanripo.org/bkk/KR6q0013/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 五燈會元續略
   identifiers:
-    alt_id:
-    - X80n1566
+    krp: KR6q0013
+    cbeta: X80n1566
+    cbeta_old_id: X80n1566
+    authorityid: CA0003465
+    json_key: X1566
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X80/X80n1566.xml
@@ -15,6103 +18,2455 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6q0013_000.yaml, hash: 'sha256:193487c1793670bee4680f205d19382201d68970cc3cdfee595dc0df1e70454f'}
-  - {seq: 2, filename: KR6q0013_002.yaml, hash: 'sha256:156e676ccf9a75c12d0b384e5865888818bb293581d29b0cfa67b0e04e92b10f'}
-  - {seq: 3, filename: KR6q0013_003.yaml, hash: 'sha256:86c728c2a00703ea686e1f57411bdbdfba44fefa1cd06aaa5cf5b21ed6e9320b'}
-  - {seq: 4, filename: KR6q0013_004.yaml, hash: 'sha256:e75ba1f0d2e3e520448d079157908b25624f6c8251041e5f0f8aa6c80f344e22'}
-  - {seq: 5, filename: KR6q0013_005.yaml, hash: 'sha256:e1e15fbc23965f1de7c29656f5195a1c1d50c0fc4a542df1e000143de320c3fc'}
-  - {seq: 6, filename: KR6q0013_006.yaml, hash: 'sha256:ad31b49c4204d0b9160419375e18e559b62091c6e76169683f22740fe8eea29e'}
-  - {seq: 7, filename: KR6q0013_007.yaml, hash: 'sha256:9d39f21b0c7130ce283e0b2e9ab4d2834de41e52de6f2a106881e25f11ebc92e'}
-  - {seq: 8, filename: KR6q0013_008.yaml, hash: 'sha256:72c5eeca72f4a521c97445e943412f65fece31404c4e6cce9ef17ba6636f57d3'}
-  - {seq: 9, filename: KR6q0013_009.yaml, hash: 'sha256:e8d664dc6f9a921ad588798b274e7445f49d458bb6327b2eac01524194bce675'}
+  - {seq: 0, filename: KR6q0013_000.yaml, hash: 'sha256:cb49a35cdfe3a49d911b394ab728428e408f52cec0052eab2b83d24482c4cdcb'}
+  - {seq: 2, filename: KR6q0013_002.yaml, hash: 'sha256:838a861930f92fc9d85a28b25e6e0e957551a5eca0ccc80568d1fc30b6c41bc3'}
+  - {seq: 3, filename: KR6q0013_003.yaml, hash: 'sha256:4b2b2afedba09c706dbbd66ae7ab046dca3f8929efa8a62b18dbe8892d25323a'}
+  - {seq: 4, filename: KR6q0013_004.yaml, hash: 'sha256:3bc0ae929242cc75d2284f692bfbfdec2296af74354e5636ece5579103835a00'}
+  - {seq: 5, filename: KR6q0013_005.yaml, hash: 'sha256:00ae86f1874f6793ae9beb0481cf03a4ad140c3da9f103e991eac1649ab2a592'}
+  - {seq: 6, filename: KR6q0013_006.yaml, hash: 'sha256:5046914aed9cc4c25d7379037689788dcc9163fe8304a46bd79dd4bf585e1a3c'}
+  - {seq: 7, filename: KR6q0013_007.yaml, hash: 'sha256:62062ae4e80a6c74d8ec9d89d95fdec765c164d0cb3de507ec5e8008765ef629'}
+  - {seq: 8, filename: KR6q0013_008.yaml, hash: 'sha256:38eb9cfa652729a35ece793882cc8bcbe65b3ef010d876b37c46c04310a895c6'}
+  - {seq: 9, filename: KR6q0013_009.yaml, hash: 'sha256:18b2ea8865fa77fd05b13b1c3bf3c9b81335d88caa42ef2e8b7b9d4dd37e2ed8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0013_000.markers.yaml, hash: 'sha256:ecb80ff4aa9c745290638f3d2495ca0869fcfdcb343f1b94cf78c9198d884cc4'}
-  - {seq: 2, role: markers, filename: assets/KR6q0013_002.markers.yaml, hash: 'sha256:8c23ac6f7b2de0b6ddf7c99149a4e67276d966fcf01bb51ed8d7c58a4e3ba47d'}
-  - {seq: 3, role: markers, filename: assets/KR6q0013_003.markers.yaml, hash: 'sha256:ae43cc3e754adbb62d7e5d8e440b5d0893c1e750a8be48a90e9b102de2a2c7fb'}
-  - {seq: 4, role: markers, filename: assets/KR6q0013_004.markers.yaml, hash: 'sha256:7f628ef52ae5559d28cfd7e10ec36a9d8cf757dc0274bc4fc97c160ec288b8b9'}
-  - {seq: 5, role: markers, filename: assets/KR6q0013_005.markers.yaml, hash: 'sha256:8fe39584a63e25c503a5a09351a7917360cccfef8b3196f9b1f3f3b2af572867'}
-  - {seq: 6, role: markers, filename: assets/KR6q0013_006.markers.yaml, hash: 'sha256:ec1a4eade787f8b6feb468b167e321cc80c581079c78f8a546fd5d71aa2dd021'}
-  - {seq: 7, role: markers, filename: assets/KR6q0013_007.markers.yaml, hash: 'sha256:2a43e9b1aff493c910399bc395cac0eed0ec7419aec755ab4b0e42ccc3600c43'}
-  - {seq: 8, role: markers, filename: assets/KR6q0013_008.markers.yaml, hash: 'sha256:a647e5f015f4644486db4edb2d481ae31456bf405e00827002445ac875446a87'}
-  - {seq: 9, role: markers, filename: assets/KR6q0013_009.markers.yaml, hash: 'sha256:c95ee5b0604eb15d814550d809b8a14a7561f2963bad3b864830b99212050359'}
+  - {seq: 0, role: markers, filename: assets/KR6q0013_000.markers.yaml, hash: 'sha256:6448f1b87a3c81813282367904297c77d13903cc3e7ca45020bce1660335aac8'}
+  - {seq: 2, role: markers, filename: assets/KR6q0013_002.markers.yaml, hash: 'sha256:06fb884b579ec912dc9fe8c25d48448556753f78b7348436dab091a075c88a4a'}
+  - {seq: 3, role: markers, filename: assets/KR6q0013_003.markers.yaml, hash: 'sha256:e7978ea8eed6ef36a5df7b25bd019d5fca3296e52a5eece05ba3fc90f2f6cf61'}
+  - {seq: 4, role: markers, filename: assets/KR6q0013_004.markers.yaml, hash: 'sha256:9fa6def3f99d5e2bb4f181b958274003d871dd91c36e3a9bd22c540f59fb4ff3'}
+  - {seq: 5, role: markers, filename: assets/KR6q0013_005.markers.yaml, hash: 'sha256:cee37ecfb7c24dd3478b0bfbcc083c76fdcb8f161bff73a39f6938b18b5adda2'}
+  - {seq: 6, role: markers, filename: assets/KR6q0013_006.markers.yaml, hash: 'sha256:ae483c4b5424757cdda78bb43ec8d469f62470cfd9c564bccd8f5c64a05317d7'}
+  - {seq: 7, role: markers, filename: assets/KR6q0013_007.markers.yaml, hash: 'sha256:d1f7f5ce2f8d03e904ea95157db4dc519565d174122a57b3e1f3d899ba070124'}
+  - {seq: 8, role: markers, filename: assets/KR6q0013_008.markers.yaml, hash: 'sha256:73a3c88b66c6a7e12aad77512b00ef4821169d63316ad5c64b6320556fa63c3a'}
+  - {seq: 9, role: markers, filename: assets/KR6q0013_009.markers.yaml, hash: 'sha256:bcb44d48df773a71e0cb6712e61c443fd602a714a16d749630d826efe3302747'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6q0013_X_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6q0013_X_000-mulu-1, span: [front, 0, 0]}
   label: No. 1566-A 五燈會元續略序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0013_X_000-mulu-2
-    span:
-    - front
-    - 456
-    - 456
+- ref: {seq: 0, marker_id: KR6q0013_X_000-mulu-2, span: [front, 456, 456]}
   label: No. 1566-B 敘
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0013_X_000-mulu-3
-    span:
-    - front
-    - 795
-    - 795
+- ref: {seq: 0, marker_id: KR6q0013_X_000-mulu-3, span: [front, 795, 795]}
   label: 凡例
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0013_X_000-mulu-4
-    span:
-    - front
-    - 1821
-    - 1821
+- ref: {seq: 0, marker_id: KR6q0013_X_000-mulu-4, span: [front, 1821, 1821]}
   label: 五燈會元續略目錄
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-juan-start
-    span:
-    - body
-    - 0
-    - 15102
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-juan-start, span: [body, 0, 15102]}
   label: 五燈會元續略卷第一上
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-1
-    span:
-    - body
-    - 11
-    - 11
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-1, span: [body, 11, 11]}
   label: 曹洞宗
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-2
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-2, span: [body, 14, 14]}
   label: 青原下十五世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-3
-    span:
-    - body
-    - 20
-    - 20
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-3, span: [body, 20, 20]}
   label: 淨慈暉禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-4
-    span:
-    - body
-    - 27
-    - 27
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-4, span: [body, 27, 27]}
   label: 常州華藏寺明極慧祚禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-5
-    span:
-    - body
-    - 74
-    - 74
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-5, span: [body, 74, 74]}
   label: 青原下十六世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-6
-    span:
-    - body
-    - 80
-    - 80
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-6, span: [body, 80, 80]}
   label: 雪竇鑑禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-7
-    span:
-    - body
-    - 87
-    - 87
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-7, span: [body, 87, 87]}
   label: 明州天童長翁如淨禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-8
-    span:
-    - body
-    - 987
-    - 987
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-8, span: [body, 987, 987]}
   label: 華藏祚禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-9
-    span:
-    - body
-    - 994
-    - 994
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-9, span: [body, 994, 994]}
   label: 東谷光禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-10
-    span:
-    - body
-    - 1047
-    - 1047
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-10, span: [body, 1047, 1047]}
   label: 青原下十七世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-11
-    span:
-    - body
-    - 1053
-    - 1053
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-11, span: [body, 1053, 1053]}
   label: 天童淨禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-12
-    span:
-    - body
-    - 1060
-    - 1060
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-12, span: [body, 1060, 1060]}
   label: 襄州鹿門覺禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-13
-    span:
-    - body
-    - 1299
-    - 1299
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-13, span: [body, 1299, 1299]}
   label: 雪菴從瑾禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-14
-    span:
-    - body
-    - 1346
-    - 1346
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-14, span: [body, 1346, 1346]}
   label: 青原下十八世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-15
-    span:
-    - body
-    - 1352
-    - 1352
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-15, span: [body, 1352, 1352]}
   label: 鹿門覺禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-16
-    span:
-    - body
-    - 1359
-    - 1359
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-16, span: [body, 1359, 1359]}
   label: 青州普照寺一辨禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-17
-    span:
-    - body
-    - 2350
-    - 2350
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-17, span: [body, 2350, 2350]}
   label: 直翁舉禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-18
-    span:
-    - body
-    - 2357
-    - 2357
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-18, span: [body, 2357, 2357]}
   label: 明州天童雲外岫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-19
-    span:
-    - body
-    - 2671
-    - 2671
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-19, span: [body, 2671, 2671]}
   label: 青原下十九世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-20
-    span:
-    - body
-    - 2677
-    - 2677
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-20, span: [body, 2677, 2677]}
   label: 普照辨禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-21
-    span:
-    - body
-    - 2684
-    - 2684
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-21, span: [body, 2684, 2684]}
   label: 磁州大明寶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-22
-    span:
-    - body
-    - 2905
-    - 2905
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-22, span: [body, 2905, 2905]}
   label: 慈雲覺禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-23
-    span:
-    - body
-    - 3145
-    - 3145
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-23, span: [body, 3145, 3145]}
   label: 天童岫禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-24
-    span:
-    - body
-    - 3152
-    - 3152
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-24, span: [body, 3152, 3152]}
   label: 明州雪竇無印大證禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-25
-    span:
-    - body
-    - 3381
-    - 3381
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-25, span: [body, 3381, 3381]}
   label: 青原下二十世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-26
-    span:
-    - body
-    - 3387
-    - 3387
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-26, span: [body, 3387, 3387]}
   label: 大明寶禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-27
-    span:
-    - body
-    - 3394
-    - 3394
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-27, span: [body, 3394, 3394]}
   label: 太原府王山體禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-28
-    span:
-    - body
-    - 3732
-    - 3732
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-28, span: [body, 3732, 3732]}
   label: 仁山恒禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-29
-    span:
-    - body
-    - 3807
-    - 3807
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-29, span: [body, 3807, 3807]}
   label: 青原下二十一世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-30
-    span:
-    - body
-    - 3814
-    - 3814
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-30, span: [body, 3814, 3814]}
   label: 王山體禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-31
-    span:
-    - body
-    - 3821
-    - 3821
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-31, span: [body, 3821, 3821]}
   label: 磁州大明雪巖滿禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-32
-    span:
-    - body
-    - 4291
-    - 4291
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-32, span: [body, 4291, 4291]}
   label: 勝默光禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-33
-    span:
-    - body
-    - 4383
-    - 4383
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-33, span: [body, 4383, 4383]}
   label: 仁山恒禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-34
-    span:
-    - body
-    - 4390
-    - 4390
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-34, span: [body, 4390, 4390]}
   label: 磁州大明詮禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-35
-    span:
-    - body
-    - 4424
-    - 4424
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-35, span: [body, 4424, 4424]}
   label: 青原下二十二世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-36
-    span:
-    - body
-    - 4431
-    - 4431
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-36, span: [body, 4431, 4431]}
   label: 雪巖滿禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-37
-    span:
-    - body
-    - 4438
-    - 4438
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-37, span: [body, 4438, 4438]}
   label: 燕京報恩寺萬松行秀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-38
-    span:
-    - body
-    - 5496
-    - 5496
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-38, span: [body, 5496, 5496]}
   label: 青原下二十三世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-39
-    span:
-    - body
-    - 5503
-    - 5503
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-39, span: [body, 5503, 5503]}
   label: 報恩秀禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-40
-    span:
-    - body
-    - 5510
-    - 5510
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-40, span: [body, 5510, 5510]}
   label: 西京少室雪庭福󱚉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-41
-    span:
-    - body
-    - 6091
-    - 6091
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-41, span: [body, 6091, 6091]}
   label: 燕京報恩林泉從倫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-42
-    span:
-    - body
-    - 6813
-    - 6813
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-42, span: [body, 6813, 6813]}
   label: 從寬禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-43
-    span:
-    - body
-    - 6845
-    - 6845
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-43, span: [body, 6845, 6845]}
   label: 上都華嚴寺全一至溫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-44
-    span:
-    - body
-    - 6975
-    - 6975
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-44, span: [body, 6975, 6975]}
   label: 丞相移剌真卿居士
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-45
-    span:
-    - body
-    - 7446
-    - 7446
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-45, span: [body, 7446, 7446]}
   label: 青原下二十四世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-46
-    span:
-    - body
-    - 7453
-    - 7453
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-46, span: [body, 7453, 7453]}
   label: 少室󱚉禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-47
-    span:
-    - body
-    - 7459
-    - 7459
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-47, span: [body, 7459, 7459]}
   label: 西京少室靈隱文泰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-48
-    span:
-    - body
-    - 7565
-    - 7565
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-48, span: [body, 7565, 7565]}
   label: 太原府報恩寺中林智泰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-49
-    span:
-    - body
-    - 7703
-    - 7703
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-49, span: [body, 7703, 7703]}
   label: 泰安州靈巖足菴淨肅禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-50
-    span:
-    - body
-    - 7913
-    - 7913
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-50, span: [body, 7913, 7913]}
   label: 青原下二十五世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-51
-    span:
-    - body
-    - 7920
-    - 7920
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-51, span: [body, 7920, 7920]}
   label: 少室泰禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-52
-    span:
-    - body
-    - 7927
-    - 7927
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-52, span: [body, 7927, 7927]}
   label: 西京寶應還源福遇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-53
-    span:
-    - body
-    - 8050
-    - 8050
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-53, span: [body, 8050, 8050]}
   label: 濟南府靈巖秋江潔禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-54
-    span:
-    - body
-    - 8160
-    - 8160
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-54, span: [body, 8160, 8160]}
   label: 靈巖肅禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-55
-    span:
-    - body
-    - 8167
-    - 8167
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-55, span: [body, 8167, 8167]}
   label: 西京寶應月嵓永達禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-56
-    span:
-    - body
-    - 8263
-    - 8263
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-56, span: [body, 8263, 8263]}
   label: 封龍山古嵓普就禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-57
-    span:
-    - body
-    - 8347
-    - 8347
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-57, span: [body, 8347, 8347]}
   label: 青原下二十六世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-58
-    span:
-    - body
-    - 8354
-    - 8354
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-58, span: [body, 8354, 8354]}
   label: 寶應遇禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-59
-    span:
-    - body
-    - 8361
-    - 8361
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-59, span: [body, 8361, 8361]}
   label: 鄧州香嚴淳拙文才禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-60
-    span:
-    - body
-    - 8599
-    - 8599
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-60, span: [body, 8599, 8599]}
   label: 靈巖潔禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-61
-    span:
-    - body
-    - 8606
-    - 8606
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-61, span: [body, 8606, 8606]}
   label: 金陵天界寺雪軒道成禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-62
-    span:
-    - body
-    - 9813
-    - 9813
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-62, span: [body, 9813, 9813]}
   label: 封龍就禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-63
-    span:
-    - body
-    - 9820
-    - 9820
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-63, span: [body, 9820, 9820]}
   label: 西京天慶寺息菴義讓禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-64
-    span:
-    - body
-    - 9948
-    - 9948
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-64, span: [body, 9948, 9948]}
   label: 青原下二十七世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-65
-    span:
-    - body
-    - 9955
-    - 9955
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-65, span: [body, 9955, 9955]}
   label: 少室才禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-66
-    span:
-    - body
-    - 9962
-    - 9962
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-66, span: [body, 9962, 9962]}
   label: 南陽府萬安寺松庭子嚴禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-67
-    span:
-    - body
-    - 10244
-    - 10244
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-67, span: [body, 10244, 10244]}
   label: 天慶讓禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-68
-    span:
-    - body
-    - 10251
-    - 10251
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-68, span: [body, 10251, 10251]}
   label: 陝州熊耳山崧溪子定禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-69
-    span:
-    - body
-    - 10358
-    - 10358
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-69, span: [body, 10358, 10358]}
   label: 青原（下）二十八世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-70
-    span:
-    - body
-    - 10365
-    - 10365
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-70, span: [body, 10365, 10365]}
   label: 萬安嚴禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-71
-    span:
-    - body
-    - 10372
-    - 10372
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-71, span: [body, 10372, 10372]}
   label: 嵩山少室凝然了改禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-72
-    span:
-    - body
-    - 10596
-    - 10596
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-72, span: [body, 10596, 10596]}
   label: 青原下二十九世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-73
-    span:
-    - body
-    - 10603
-    - 10603
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-73, span: [body, 10603, 10603]}
   label: 少室改禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-74
-    span:
-    - body
-    - 10610
-    - 10610
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-74, span: [body, 10610, 10610]}
   label: 嵩山少室俱空契斌禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-75
-    span:
-    - body
-    - 10693
-    - 10693
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-75, span: [body, 10693, 10693]}
   label: 青原下三十世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-76
-    span:
-    - body
-    - 10699
-    - 10699
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-76, span: [body, 10699, 10699]}
   label: 少室斌禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-77
-    span:
-    - body
-    - 10706
-    - 10706
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-77, span: [body, 10706, 10706]}
   label: 西京定國寺無方可從禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-78
-    span:
-    - body
-    - 10898
-    - 10898
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-78, span: [body, 10898, 10898]}
   label: 青原下三十一世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-79
-    span:
-    - body
-    - 10905
-    - 10905
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-79, span: [body, 10905, 10905]}
   label: 定國從禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-80
-    span:
-    - body
-    - 10912
-    - 10912
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-80, span: [body, 10912, 10912]}
   label: 嵩山少室月舟文載禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-81
-    span:
-    - body
-    - 11189
-    - 11189
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-81, span: [body, 11189, 11189]}
   label: 青原下三十二世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-82
-    span:
-    - body
-    - 11196
-    - 11196
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-82, span: [body, 11196, 11196]}
   label: 少室載禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-83
-    span:
-    - body
-    - 11203
-    - 11203
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-83, span: [body, 11203, 11203]}
   label: 北京宗鏡菴小山宗書禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-84
-    span:
-    - body
-    - 11540
-    - 11540
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-84, span: [body, 11540, 11540]}
   label: 青原下三十三世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-85
-    span:
-    - body
-    - 11547
-    - 11547
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-85, span: [body, 11547, 11547]}
   label: 宗鏡書禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-86
-    span:
-    - body
-    - 11554
-    - 11554
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-86, span: [body, 11554, 11554]}
   label: 西京少宗幻休常潤禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-87
-    span:
-    - body
-    - 12155
-    - 12155
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-87, span: [body, 12155, 12155]}
   label: 建昌府廩山蘊空常忠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-88
-    span:
-    - body
-    - 12285
-    - 12285
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-88, span: [body, 12285, 12285]}
   label: 青原下三十四世
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-89
-    span:
-    - body
-    - 12292
-    - 12292
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-89, span: [body, 12292, 12292]}
   label: 少室潤禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-90
-    span:
-    - body
-    - 12299
-    - 12299
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-90, span: [body, 12299, 12299]}
   label: 北京大覺寺慈舟方念禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-91
-    span:
-    - body
-    - 12858
-    - 12858
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-91, span: [body, 12858, 12858]}
   label: 嵩山少室無言正道禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-92
-    span:
-    - body
-    - 13267
-    - 13267
+  level: 4
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-92, span: [body, 13267, 13267]}
   label: 廩山忠禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0013_X_001a-mulu-93
-    span:
-    - body
-    - 13274
-    - 13274
+  level: 3
+- ref: {seq: 2, marker_id: KR6q0013_X_001a-mulu-93, span: [body, 13274, 13274]}
   label: 建昌府壽昌無明慧經禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-juan-start
-    span:
-    - body
-    - 0
-    - 17240
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-juan-start, span: [body, 0, 17240]}
   label: 五燈會元續略卷第一下
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-1
-    span:
-    - body
-    - 11
-    - 11
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-1, span: [body, 11, 11]}
   label: 青原下三十五世
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-2
-    span:
-    - body
-    - 18
-    - 18
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-2, span: [body, 18, 18]}
   label: 大覺念禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-3
-    span:
-    - body
-    - 25
-    - 25
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-3, span: [body, 25, 25]}
   label: 紹興府雲門顯聖寺湛然圓澄禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-4
-    span:
-    - body
-    - 2111
-    - 2111
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-4, span: [body, 2111, 2111]}
   label: 少室道禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-5
-    span:
-    - body
-    - 2118
-    - 2118
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-5, span: [body, 2118, 2118]}
   label: 嵩山少室心悅慧喜禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-6
-    span:
-    - body
-    - 2222
-    - 2222
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-6, span: [body, 2222, 2222]}
   label: 壽昌經禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-7
-    span:
-    - body
-    - 2229
-    - 2229
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-7, span: [body, 2229, 2229]}
   label: 廣信府博山無異元來禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-8
-    span:
-    - body
-    - 4258
-    - 4258
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-8, span: [body, 4258, 4258]}
   label: 建寧府東苑慧臺元鏡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-9
-    span:
-    - body
-    - 5011
-    - 5011
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-9, span: [body, 5011, 5011]}
   label: 壽昌閴然元謐禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-10
-    span:
-    - body
-    - 5558
-    - 5558
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-10, span: [body, 5558, 5558]}
   label: 福州鼓山永覺元賢禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-11
-    span:
-    - body
-    - 6075
-    - 6075
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-11, span: [body, 6075, 6075]}
   label: 青原下三十六世
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-12
-    span:
-    - body
-    - 6082
-    - 6082
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-12, span: [body, 6082, 6082]}
   label: 雲門澄禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-13
-    span:
-    - body
-    - 6089
-    - 6089
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-13, span: [body, 6089, 6089]}
   label: 指南明徹禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-14
-    span:
-    - body
-    - 6468
-    - 6468
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-14, span: [body, 6468, 6468]}
   label: 麥浪明懷禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-15
-    span:
-    - body
-    - 7173
-    - 7173
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-15, span: [body, 7173, 7173]}
   label: 杭州佛日石雨明方禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-16
-    span:
-    - body
-    - 9355
-    - 9355
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-16, span: [body, 9355, 9355]}
   label: 紹興府化山三宜明盂禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-17
-    span:
-    - body
-    - 10417
-    - 10417
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-17, span: [body, 10417, 10417]}
   label: 紹興府東山爾密明澓禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-18
-    span:
-    - body
-    - 11413
-    - 11413
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-18, span: [body, 11413, 11413]}
   label: 紹興府香雪菴具足明有禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-19
-    span:
-    - body
-    - 11817
-    - 11817
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-19, span: [body, 11817, 11817]}
   label: 南昌府百丈瑞白明雪禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-20
-    span:
-    - body
-    - 13161
-    - 13161
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-20, span: [body, 13161, 13161]}
   label: 雁田柳湞居士
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-21
-    span:
-    - body
-    - 13416
-    - 13416
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-21, span: [body, 13416, 13416]}
   label: 葉曇茂居士
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-22
-    span:
-    - body
-    - 13605
-    - 13605
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-22, span: [body, 13605, 13605]}
   label: 博山來禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-23
-    span:
-    - body
-    - 13612
-    - 13612
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-23, span: [body, 13612, 13612]}
   label: 廣信府瀛山雪關智誾禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-24
-    span:
-    - body
-    - 15119
-    - 15119
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-24, span: [body, 15119, 15119]}
   label: 開府集生余大成居士
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-25
-    span:
-    - body
-    - 15488
-    - 15488
+  level: 4
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-25, span: [body, 15488, 15488]}
   label: 東苑鏡禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0013_X_001b-mulu-26
-    span:
-    - body
-    - 15495
-    - 15495
+  level: 3
+- ref: {seq: 3, marker_id: KR6q0013_X_001b-mulu-26, span: [body, 15495, 15495]}
   label: 杭州徑山覺浪道盛禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-juan-start
-    span:
-    - body
-    - 0
-    - 9646
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-juan-start, span: [body, 0, 9646]}
   label: 五燈會元續略卷第二上
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-1
-    span:
-    - body
-    - 11
-    - 11
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-1, span: [body, 11, 11]}
   label: 臨濟宗
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-2
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-2, span: [body, 14, 14]}
   label: 南嶽下十六世
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-3
-    span:
-    - body
-    - 20
-    - 20
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-3, span: [body, 20, 20]}
   label: 黃龍忠禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-4
-    span:
-    - body
-    - 27
-    - 27
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-4, span: [body, 27, 27]}
   label: 袁州慈化寺普菴印肅禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-5
-    span:
-    - body
-    - 464
-    - 464
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-5, span: [body, 464, 464]}
   label: 南嶽下十七世
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-6
-    span:
-    - body
-    - 470
-    - 470
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-6, span: [body, 470, 470]}
   label: 東林顏禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-7
-    span:
-    - body
-    - 477
-    - 477
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-7, span: [body, 477, 477]}
   label: 成都府昭覺紹淵禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-8
-    span:
-    - body
-    - 715
-    - 715
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-8, span: [body, 715, 715]}
   label: 育王光禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-9
-    span:
-    - body
-    - 722
-    - 722
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-9, span: [body, 722, 722]}
   label: 臨安府靈隱妙峰之善禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-10
-    span:
-    - body
-    - 1031
-    - 1031
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-10, span: [body, 1031, 1031]}
   label: 臨安府淨慈北㵎居簡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-11
-    span:
-    - body
-    - 1338
-    - 1338
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-11, span: [body, 1338, 1338]}
   label: 臨安府徑山浙翁如琰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-12
-    span:
-    - body
-    - 1395
-    - 1395
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-12, span: [body, 1395, 1395]}
   label: 慶元府天童無際派禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-13
-    span:
-    - body
-    - 1439
-    - 1439
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-13, span: [body, 1439, 1439]}
   label: 東禪性空觀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-14
-    span:
-    - body
-    - 1591
-    - 1591
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-14, span: [body, 1591, 1591]}
   label: 上方朴翁銛禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-15
-    span:
-    - body
-    - 1630
-    - 1630
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-15, span: [body, 1630, 1630]}
   label: 慶元府育王秀巖師瑞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-16
-    span:
-    - body
-    - 1728
-    - 1728
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-16, span: [body, 1728, 1728]}
   label: 慶元府育王孤雲權禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-17
-    span:
-    - body
-    - 1847
-    - 1847
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-17, span: [body, 1847, 1847]}
   label: 臨安府淨慈退谷義雲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-18
-    span:
-    - body
-    - 2182
-    - 2182
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-18, span: [body, 2182, 2182]}
   label: 慶元府育王空叟宗印禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-19
-    span:
-    - body
-    - 2266
-    - 2266
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-19, span: [body, 2266, 2266]}
   label: 金陵鍾山鐵牛印禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-20
-    span:
-    - body
-    - 2344
-    - 2344
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-20, span: [body, 2344, 2344]}
   label: 東禪嶽禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-21
-    span:
-    - body
-    - 2351
-    - 2351
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-21, span: [body, 2351, 2351]}
   label: 福州鼓山石菴知玿禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-22
-    span:
-    - body
-    - 2398
-    - 2398
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-22, span: [body, 2398, 2398]}
   label: 天童全禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-23
-    span:
-    - body
-    - 2405
-    - 2405
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-23, span: [body, 2405, 2405]}
   label: 慶元府育王笑翁妙堪禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-24
-    span:
-    - body
-    - 2588
-    - 2588
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-24, span: [body, 2588, 2588]}
   label: 臨安府靈隱石鼓希夷禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-25
-    span:
-    - body
-    - 2680
-    - 2680
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-25, span: [body, 2680, 2680]}
   label: 雪峰然禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-26
-    span:
-    - body
-    - 2695
-    - 2695
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-26, span: [body, 2695, 2695]}
   label: 如如顏丙居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-27
-    span:
-    - body
-    - 2736
-    - 2736
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-27, span: [body, 2736, 2736]}
   label: 淨慈一禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-28
-    span:
-    - body
-    - 2743
-    - 2743
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-28, span: [body, 2743, 2743]}
   label: 慶元府天童息菴達觀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-29
-    span:
-    - body
-    - 2871
-    - 2871
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-29, span: [body, 2871, 2871]}
   label: 焦山禮禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-30
-    span:
-    - body
-    - 2878
-    - 2878
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-30, span: [body, 2878, 2878]}
   label: 慶元府天童癡鈍智頴禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-31
-    span:
-    - body
-    - 2926
-    - 2926
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-31, span: [body, 2926, 2926]}
   label: 大洪證禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-32
-    span:
-    - body
-    - 2933
-    - 2933
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-32, span: [body, 2933, 2933]}
   label: 萬壽月林師觀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-33
-    span:
-    - body
-    - 2964
-    - 2964
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-33, span: [body, 2964, 2964]}
   label: 南嶽下十八世
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-34
-    span:
-    - body
-    - 2970
-    - 2970
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-34, span: [body, 2970, 2970]}
   label: 鼓山永禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-35
-    span:
-    - body
-    - 2977
-    - 2977
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-35, span: [body, 2977, 2977]}
   label: 臨安府淨慈晦翁悟明禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-36
-    span:
-    - body
-    - 3158
-    - 3158
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-36, span: [body, 3158, 3158]}
   label: 靈隱善禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-37
-    span:
-    - body
-    - 3165
-    - 3165
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-37, span: [body, 3165, 3165]}
   label: 福州雪峰藏叟善珍禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-38
-    span:
-    - body
-    - 3449
-    - 3449
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-38, span: [body, 3449, 3449]}
   label: 吉安府龍濟山友雲宗鍪禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-39
-    span:
-    - body
-    - 3782
-    - 3782
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-39, span: [body, 3782, 3782]}
   label: 杭州淨慈東叟仲頴禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-40
-    span:
-    - body
-    - 3823
-    - 3823
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-40, span: [body, 3823, 3823]}
   label: 淨慈簡禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-41
-    span:
-    - body
-    - 3830
-    - 3830
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-41, span: [body, 3830, 3830]}
   label: 慶元府育王物初大觀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-42
-    span:
-    - body
-    - 4191
-    - 4191
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-42, span: [body, 4191, 4191]}
   label: 徑山琰禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-43
-    span:
-    - body
-    - 4198
-    - 4198
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-43, span: [body, 4198, 4198]}
   label: 臨安府淨慈偃淡廣聞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-44
-    span:
-    - body
-    - 4549
-    - 4549
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-44, span: [body, 4549, 4549]}
   label: 臨安府靈隱大川普濟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-45
-    span:
-    - body
-    - 4612
-    - 4612
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-45, span: [body, 4612, 4612]}
   label: 臨安府徑山淮海原肇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-46
-    span:
-    - body
-    - 4744
-    - 4744
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-46, span: [body, 4744, 4744]}
   label: 婺州雙林介石朋禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-47
-    span:
-    - body
-    - 4797
-    - 4797
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-47, span: [body, 4797, 4797]}
   label: 東山源禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-48
-    span:
-    - body
-    - 4836
-    - 4836
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-48, span: [body, 4836, 4836]}
   label: 弁山阡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-49
-    span:
-    - body
-    - 4870
-    - 4870
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-49, span: [body, 4870, 4870]}
   label: 育王瑞禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-50
-    span:
-    - body
-    - 4877
-    - 4877
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-50, span: [body, 4877, 4877]}
   label: 慶元府瑞巖無量崇壽禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-51
-    span:
-    - body
-    - 4935
-    - 4935
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-51, span: [body, 4935, 4935]}
   label: 天童派禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-52
-    span:
-    - body
-    - 4942
-    - 4942
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-52, span: [body, 4942, 4942]}
   label: 無境徹禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-53
-    span:
-    - body
-    - 4999
-    - 4999
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-53, span: [body, 4999, 4999]}
   label: 天童觀禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-54
-    span:
-    - body
-    - 5006
-    - 5006
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-54, span: [body, 5006, 5006]}
   label: 平江府虎丘󱢽堂善濟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-55
-    span:
-    - body
-    - 5051
-    - 5051
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-55, span: [body, 5051, 5051]}
   label: 天童頴禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-56
-    span:
-    - body
-    - 5058
-    - 5058
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-56, span: [body, 5058, 5058]}
   label: 臨安府靈隱荊叟如玨禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-57
-    span:
-    - body
-    - 5200
-    - 5200
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-57, span: [body, 5200, 5200]}
   label: 萬壽觀禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-58
-    span:
-    - body
-    - 5207
-    - 5207
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-58, span: [body, 5207, 5207]}
   label: 杭州黃龍無門慧開禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-59
-    span:
-    - body
-    - 5459
-    - 5459
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-59, span: [body, 5459, 5459]}
   label: 潭州石霜竹巖妙印禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-60
-    span:
-    - body
-    - 5503
-    - 5503
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-60, span: [body, 5503, 5503]}
   label: 南嶽下十九世
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-61
-    span:
-    - body
-    - 5509
-    - 5509
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-61, span: [body, 5509, 5509]}
   label: 徑山珍禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-62
-    span:
-    - body
-    - 5516
-    - 5516
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-62, span: [body, 5516, 5516]}
   label: 杭州徑山元叟行端禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-63
-    span:
-    - body
-    - 6498
-    - 6498
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-63, span: [body, 6498, 6498]}
   label: 淨慈頴禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-64
-    span:
-    - body
-    - 6505
-    - 6505
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-64, span: [body, 6505, 6505]}
   label: 溫州江心一山了萬禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-65
-    span:
-    - body
-    - 6651
-    - 6651
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-65, span: [body, 6651, 6651]}
   label: 明州岳林栯堂益禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-66
-    span:
-    - body
-    - 6783
-    - 6783
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-66, span: [body, 6783, 6783]}
   label: 育王觀禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-67
-    span:
-    - body
-    - 6790
-    - 6790
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-67, span: [body, 6790, 6790]}
   label: 洪州仰山晦機元熈禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-68
-    span:
-    - body
-    - 7085
-    - 7085
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-68, span: [body, 7085, 7085]}
   label: 淨慈聞禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-69
-    span:
-    - body
-    - 7092
-    - 7092
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-69, span: [body, 7092, 7092]}
   label: 杭州徑山雲峰妙高禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-70
-    span:
-    - body
-    - 7674
-    - 7674
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-70, span: [body, 7674, 7674]}
   label: 明州天童止泓鑒禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-71
-    span:
-    - body
-    - 7720
-    - 7720
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-71, span: [body, 7720, 7720]}
   label: 雙林朋禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-72
-    span:
-    - body
-    - 7727
-    - 7727
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-72, span: [body, 7727, 7727]}
   label: 杭州靈隱悅堂祖誾禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-73
-    span:
-    - body
-    - 8016
-    - 8016
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-73, span: [body, 8016, 8016]}
   label: 靈隱濟禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-74
-    span:
-    - body
-    - 8023
-    - 8023
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-74, span: [body, 8023, 8023]}
   label: 慶元府雪竇野翁炳同禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-75
-    span:
-    - body
-    - 8138
-    - 8138
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-75, span: [body, 8138, 8138]}
   label: 薦福燦禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-76
-    span:
-    - body
-    - 8145
-    - 8145
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-76, span: [body, 8145, 8145]}
   label: 福寧州支提山愚叟澄鑑禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-77
-    span:
-    - body
-    - 8236
-    - 8236
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-77, span: [body, 8236, 8236]}
   label: 華藏淨禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-78
-    span:
-    - body
-    - 8243
-    - 8243
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-78, span: [body, 8243, 8243]}
   label: 慶元府天童西江謀禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-79
-    span:
-    - body
-    - 8288
-    - 8288
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-79, span: [body, 8288, 8288]}
   label: 徑山玨禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-80
-    span:
-    - body
-    - 8295
-    - 8295
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-80, span: [body, 8295, 8295]}
   label: 杭州中天竺空巖有禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-81
-    span:
-    - body
-    - 8350
-    - 8350
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-81, span: [body, 8350, 8350]}
   label: 黃龍開禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-82
-    span:
-    - body
-    - 8357
-    - 8357
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-82, span: [body, 8357, 8357]}
   label: 杭州護國臭菴宗禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-83
-    span:
-    - body
-    - 8466
-    - 8466
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-83, span: [body, 8466, 8466]}
   label: 溫州瞎驢無見禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-84
-    span:
-    - body
-    - 8501
-    - 8501
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-84, span: [body, 8501, 8501]}
   label: 放牛余居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-85
-    span:
-    - body
-    - 8970
-    - 8970
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-85, span: [body, 8970, 8970]}
   label: 孤峰秀禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-86
-    span:
-    - body
-    - 8977
-    - 8977
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-86, span: [body, 8977, 8977]}
   label: 福州鼓山皖山正凝禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-87
-    span:
-    - body
-    - 9165
-    - 9165
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-87, span: [body, 9165, 9165]}
   label: 婺州雙林一衲介禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-88
-    span:
-    - body
-    - 9213
-    - 9213
+  level: 4
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-88, span: [body, 9213, 9213]}
   label: 容菴海禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0013_X_002a-mulu-89
-    span:
-    - body
-    - 9220
-    - 9220
+  level: 3
+- ref: {seq: 4, marker_id: KR6q0013_X_002a-mulu-89, span: [body, 9220, 9220]}
   label: 燕京慶壽中和璋禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-juan-start
-    span:
-    - body
-    - 0
-    - 19362
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-juan-start, span: [body, 0, 19362]}
   label: 五燈會元續略卷第二下
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-1
-    span:
-    - body
-    - 11
-    - 11
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-1, span: [body, 11, 11]}
   label: 南嶽下二十世
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-2
-    span:
-    - body
-    - 17
-    - 17
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-2, span: [body, 17, 17]}
   label: 徑山端禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-3
-    span:
-    - body
-    - 24
-    - 24
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-3, span: [body, 24, 24]}
   label: 杭州靈隱性原慧明禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-4
-    span:
-    - body
-    - 409
-    - 409
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-4, span: [body, 409, 409]}
   label: 海鹽州天寧楚石梵琦禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-5
-    span:
-    - body
-    - 1819
-    - 1819
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-5, span: [body, 1819, 1819]}
   label: 杭州徑山愚菴智及禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-6
-    span:
-    - body
-    - 3003
-    - 3003
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-6, span: [body, 3003, 3003]}
   label: 蘇州府萬壽寺行中至仁禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-7
-    span:
-    - body
-    - 3113
-    - 3113
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-7, span: [body, 3113, 3113]}
   label: 紹興府天衣天鏡元瀞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-8
-    span:
-    - body
-    - 3275
-    - 3275
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-8, span: [body, 3275, 3275]}
   label: 台州國清夢堂曇噩禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-9
-    span:
-    - body
-    - 3470
-    - 3470
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-9, span: [body, 3470, 3470]}
   label: 杭州府徑山古鼎祖銘禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-10
-    span:
-    - body
-    - 3742
-    - 3742
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-10, span: [body, 3742, 3742]}
   label: 杭州靈隱竹泉法林禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-11
-    span:
-    - body
-    - 4087
-    - 4087
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-11, span: [body, 4087, 4087]}
   label: 杭州徑山復原福報禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-12
-    span:
-    - body
-    - 4349
-    - 4349
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-12, span: [body, 4349, 4349]}
   label: 仰山熈禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-13
-    span:
-    - body
-    - 4356
-    - 4356
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-13, span: [body, 4356, 4356]}
   label: 金陵龍翔笑隱大訢禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-14
-    span:
-    - body
-    - 4984
-    - 4984
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-14, span: [body, 4984, 4984]}
   label: 金陵保寧仲方天倫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-15
-    span:
-    - body
-    - 5206
-    - 5206
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-15, span: [body, 5206, 5206]}
   label: 杭州中天竺一關正逵禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-16
-    span:
-    - body
-    - 5420
-    - 5420
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-16, span: [body, 5420, 5420]}
   label: 明州育王石室祖瑛禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-17
-    span:
-    - body
-    - 5530
-    - 5530
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-17, span: [body, 5530, 5530]}
   label: 嘉興府祥符寺梅屋念常禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-18
-    span:
-    - body
-    - 5657
-    - 5657
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-18, span: [body, 5657, 5657]}
   label: 靈隱誾禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-19
-    span:
-    - body
-    - 5664
-    - 5664
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-19, span: [body, 5664, 5664]}
   label: 江州東林無外宗廓禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-20
-    span:
-    - body
-    - 5738
-    - 5738
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-20, span: [body, 5738, 5738]}
   label: 皷山凝禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-21
-    span:
-    - body
-    - 5745
-    - 5745
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-21, span: [body, 5745, 5745]}
   label: 蒙山異禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-22
-    span:
-    - body
-    - 6146
-    - 6146
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-22, span: [body, 6146, 6146]}
   label: 金牛真禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-23
-    span:
-    - body
-    - 6153
-    - 6153
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-23, span: [body, 6153, 6153]}
   label: 舒州太湖無用寬禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-24
-    span:
-    - body
-    - 6308
-    - 6308
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-24, span: [body, 6308, 6308]}
   label: 慶壽璋禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-25
-    span:
-    - body
-    - 6315
-    - 6315
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-25, span: [body, 6315, 6315]}
   label: 燕京慶壽寺海雲印簡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-26
-    span:
-    - body
-    - 6620
-    - 6620
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-26, span: [body, 6620, 6620]}
   label: 南嶽下二十一世
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-27
-    span:
-    - body
-    - 6627
-    - 6627
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-27, span: [body, 6627, 6627]}
   label: 萬壽仁禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-28
-    span:
-    - body
-    - 6634
-    - 6634
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-28, span: [body, 6634, 6634]}
   label: 杭州徑山南石文琇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-29
-    span:
-    - body
-    - 7013
-    - 7013
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-29, span: [body, 7013, 7013]}
   label: 徑山銘禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-30
-    span:
-    - body
-    - 7020
-    - 7020
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-30, span: [body, 7020, 7020]}
   label: 喜興府天寧西白力金禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-31
-    span:
-    - body
-    - 7223
-    - 7223
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-31, span: [body, 7223, 7223]}
   label: 杭州徑山象源仁淑禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-32
-    span:
-    - body
-    - 7255
-    - 7255
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-32, span: [body, 7255, 7255]}
   label: 龍翔訴禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-33
-    span:
-    - body
-    - 7262
-    - 7262
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-33, span: [body, 7262, 7262]}
   label: 南京天界覺原慧曇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-34
-    span:
-    - body
-    - 7906
-    - 7906
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-34, span: [body, 7906, 7906]}
   label: 南京天界寺季譚宗泐禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-35
-    span:
-    - body
-    - 8258
-    - 8258
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-35, span: [body, 8258, 8258]}
   label: 九江府圓通約之崇󱚉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-36
-    span:
-    - body
-    - 8427
-    - 8427
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-36, span: [body, 8427, 8427]}
   label: 杭州靈隱用貞輔良禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-37
-    span:
-    - body
-    - 8611
-    - 8611
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-37, span: [body, 8611, 8611]}
   label: 紹興府寶相寺清遠懷渭禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-38
-    span:
-    - body
-    - 8897
-    - 8897
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-38, span: [body, 8897, 8897]}
   label: 竺田霖禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-39
-    span:
-    - body
-    - 8904
-    - 8904
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-39, span: [body, 8904, 8904]}
   label: 安吉州道場孤峰明德禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-40
-    span:
-    - body
-    - 9196
-    - 9196
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-40, span: [body, 9196, 9196]}
   label: 天池信禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-41
-    span:
-    - body
-    - 9203
-    - 9203
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-41, span: [body, 9203, 9203]}
   label: 杭州大慈止巖成禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-42
-    span:
-    - body
-    - 9377
-    - 9377
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-42, span: [body, 9377, 9377]}
   label: 建寧府天寶山鐵關法樞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-43
-    span:
-    - body
-    - 9653
-    - 9653
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-43, span: [body, 9653, 9653]}
   label: 蒙山異禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-44
-    span:
-    - body
-    - 9660
-    - 9660
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-44, span: [body, 9660, 9660]}
   label: 鐵山瓊禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-45
-    span:
-    - body
-    - 10093
-    - 10093
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-45, span: [body, 10093, 10093]}
   label: 無能教禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-46
-    span:
-    - body
-    - 10100
-    - 10100
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-46, span: [body, 10100, 10100]}
   label: 西湖妙果竺源水盛禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-47
-    span:
-    - body
-    - 10245
-    - 10245
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-47, span: [body, 10245, 10245]}
   label: 無用寬禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-48
-    span:
-    - body
-    - 10252
-    - 10252
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-48, span: [body, 10252, 10252]}
   label: 重慶府縉雲山如海真禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-49
-    span:
-    - body
-    - 10365
-    - 10365
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-49, span: [body, 10365, 10365]}
   label: 常州龍池一源永寧禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-50
-    span:
-    - body
-    - 10677
-    - 10677
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-50, span: [body, 10677, 10677]}
   label: 南嶽下二十二世
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-51
-    span:
-    - body
-    - 10684
-    - 10684
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-51, span: [body, 10684, 10684]}
   label: 雙林誾禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-52
-    span:
-    - body
-    - 10691
-    - 10691
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-52, span: [body, 10691, 10691]}
   label: 杭州徑山月江宗淨禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-53
-    span:
-    - body
-    - 10774
-    - 10774
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-53, span: [body, 10774, 10774]}
   label: 天界曇禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-54
-    span:
-    - body
-    - 10781
-    - 10781
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-54, span: [body, 10781, 10781]}
   label: 南京靈谷定巖淨戒禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-55
-    span:
-    - body
-    - 10836
-    - 10836
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-55, span: [body, 10836, 10836]}
   label: 大慈成禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-56
-    span:
-    - body
-    - 10843
-    - 10843
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-56, span: [body, 10843, 10843]}
   label: 衢州烏石山傑峰世愚禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-57
-    span:
-    - body
-    - 12141
-    - 12141
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-57, span: [body, 12141, 12141]}
   label: 天寶樞禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-58
-    span:
-    - body
-    - 12148
-    - 12148
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-58, span: [body, 12148, 12148]}
   label: 福州雪峰逆川智順禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-59
-    span:
-    - body
-    - 12509
-    - 12509
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-59, span: [body, 12509, 12509]}
   label: 鐵山瓊禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-60
-    span:
-    - body
-    - 12516
-    - 12516
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-60, span: [body, 12516, 12516]}
   label: 汝州香山無聞聦禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-61
-    span:
-    - body
-    - 13019
-    - 13019
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-61, span: [body, 13019, 13019]}
   label: 晉雲真禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-62
-    span:
-    - body
-    - 13026
-    - 13026
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-62, span: [body, 13026, 13026]}
   label: 代州五臺靈鷲碧峰寶金禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-63
-    span:
-    - body
-    - 13585
-    - 13585
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-63, span: [body, 13585, 13585]}
   label: 南嶽下二十三世
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-64
-    span:
-    - body
-    - 13592
-    - 13592
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-64, span: [body, 13592, 13592]}
   label: 淨慈聯禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-65
-    span:
-    - body
-    - 13599
-    - 13599
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-65, span: [body, 13599, 13599]}
   label: 杭州慈光寺立中成禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-66
-    span:
-    - body
-    - 13666
-    - 13666
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-66, span: [body, 13666, 13666]}
   label: 烏石愚禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-67
-    span:
-    - body
-    - 13673
-    - 13673
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-67, span: [body, 13673, 13673]}
   label: 南京靈谷寺無涯非幻禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-68
-    span:
-    - body
-    - 13846
-    - 13846
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-68, span: [body, 13846, 13846]}
   label: 羅陽三峰寺太初啟原禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-69
-    span:
-    - body
-    - 13916
-    - 13916
+  level: 4
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-69, span: [body, 13916, 13916]}
   label: 禪門達者不出於世與世出而未詳法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-70
-    span:
-    - body
-    - 13935
-    - 13935
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-70, span: [body, 13935, 13935]}
   label: 青州佛覺禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-71
-    span:
-    - body
-    - 14031
-    - 14031
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-71, span: [body, 14031, 14031]}
   label: 圓通善國師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-72
-    span:
-    - body
-    - 14488
-    - 14488
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-72, span: [body, 14488, 14488]}
   label: 燕京慶壽玄悟玉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-73
-    span:
-    - body
-    - 14645
-    - 14645
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-73, span: [body, 14645, 14645]}
   label: 黃山趙文孺居士
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-74
-    span:
-    - body
-    - 14691
-    - 14691
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-74, span: [body, 14691, 14691]}
   label: 高郵定禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-75
-    span:
-    - body
-    - 14747
-    - 14747
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-75, span: [body, 14747, 14747]}
   label: 鄭州普照寶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-76
-    span:
-    - body
-    - 14825
-    - 14825
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-76, span: [body, 14825, 14825]}
   label: 杭州徑山雲菴慶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-77
-    span:
-    - body
-    - 14892
-    - 14892
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-77, span: [body, 14892, 14892]}
   label: 竹林巨川海禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-78
-    span:
-    - body
-    - 14931
-    - 14931
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-78, span: [body, 14931, 14931]}
   label: 燕京慶壽寺虗明教亨禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-79
-    span:
-    - body
-    - 15168
-    - 15168
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-79, span: [body, 15168, 15168]}
   label: 鎮府嘉山來禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-80
-    span:
-    - body
-    - 15213
-    - 15213
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-80, span: [body, 15213, 15213]}
   label: 玉溪通玄菴圓通禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-81
-    span:
-    - body
-    - 15383
-    - 15383
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-81, span: [body, 15383, 15383]}
   label: 五臺鐵勤院子範慧洪大師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-82
-    span:
-    - body
-    - 15457
-    - 15457
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-82, span: [body, 15457, 15457]}
   label: 建寧府獎山慧空元模禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-83
-    span:
-    - body
-    - 15730
-    - 15730
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-83, span: [body, 15730, 15730]}
   label: 鄭州普照寺佛光道悟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-84
-    span:
-    - body
-    - 15908
-    - 15908
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-84, span: [body, 15908, 15908]}
   label: 杭州靈隱普覺淳朋禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-85
-    span:
-    - body
-    - 15996
-    - 15996
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-85, span: [body, 15996, 15996]}
   label: 九峰壽首座
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-86
-    span:
-    - body
-    - 16035
-    - 16035
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-86, span: [body, 16035, 16035]}
   label: 天台上雲峰無盡祖燈禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-87
-    span:
-    - body
-    - 16305
-    - 16305
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-87, span: [body, 16305, 16305]}
   label: 杭州仙林寺雪庭禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-88
-    span:
-    - body
-    - 16700
-    - 16700
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-88, span: [body, 16700, 16700]}
   label: 少林匾囤無空悟頓禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-89
-    span:
-    - body
-    - 16901
-    - 16901
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-89, span: [body, 16901, 16901]}
   label: 金陵永寧古淵清禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-90
-    span:
-    - body
-    - 16957
-    - 16957
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-90, span: [body, 16957, 16957]}
   label: 伏牛無礙明理禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-91
-    span:
-    - body
-    - 17190
-    - 17190
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-91, span: [body, 17190, 17190]}
   label: 杭州府雲棲蓮池袾宏大師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-92
-    span:
-    - body
-    - 17838
-    - 17838
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-92, span: [body, 17838, 17838]}
   label: 達觀真可紫柏大師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-93
-    span:
-    - body
-    - 18153
-    - 18153
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-93, span: [body, 18153, 18153]}
   label: 光州黃檗無念深有禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-94
-    span:
-    - body
-    - 18806
-    - 18806
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-94, span: [body, 18806, 18806]}
   label: 夔州白馬寺儀峰方彖禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0013_X_002b-mulu-95
-    span:
-    - body
-    - 19011
-    - 19011
+  level: 3
+- ref: {seq: 5, marker_id: KR6q0013_X_002b-mulu-95, span: [body, 19011, 19011]}
   label: 廣信府鵞湖養菴心禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-juan-start
-    span:
-    - body
-    - 0
-    - 11364
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-juan-start, span: [body, 0, 11364]}
   label: 五燈會元續略卷第三上
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-1
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-1, span: [body, 14, 14]}
   label: 南嶽下十八世
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-2
-    span:
-    - body
-    - 20
-    - 20
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-2, span: [body, 20, 20]}
   label: 天童傑禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-3
-    span:
-    - body
-    - 27
-    - 27
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-3, span: [body, 27, 27]}
   label: 夔州臥龍山破菴祖先禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-4
-    span:
-    - body
-    - 138
-    - 138
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-4, span: [body, 138, 138]}
   label: 臨安府靈隱松源崇嶽禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-5
-    span:
-    - body
-    - 1169
-    - 1169
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-5, span: [body, 1169, 1169]}
   label: 慶元府天童枯禪自鏡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-6
-    span:
-    - body
-    - 1217
-    - 1217
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-6, span: [body, 1217, 1217]}
   label: 饒州薦福曹原生禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-7
-    span:
-    - body
-    - 1262
-    - 1262
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-7, span: [body, 1262, 1262]}
   label: 太平府隱靜萬菴致柔禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-8
-    span:
-    - body
-    - 1325
-    - 1325
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-8, span: [body, 1325, 1325]}
   label: 臨安府淨慈潛菴慧光禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-9
-    span:
-    - body
-    - 1368
-    - 1368
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-9, span: [body, 1368, 1368]}
   label: 侍郎張鎡居士
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-10
-    span:
-    - body
-    - 1639
-    - 1639
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-10, span: [body, 1639, 1639]}
   label: 南嶽下十九世
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-11
-    span:
-    - body
-    - 1645
-    - 1645
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-11, span: [body, 1645, 1645]}
   label: 臥龍先禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-12
-    span:
-    - body
-    - 1652
-    - 1652
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-12, span: [body, 1652, 1652]}
   label: 臨安府徑山無準師範禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-13
-    span:
-    - body
-    - 2178
-    - 2178
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-13, span: [body, 2178, 2178]}
   label: 臨安府靈隱石田法薰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-14
-    span:
-    - body
-    - 2393
-    - 2393
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-14, span: [body, 2393, 2393]}
   label: 南康府雲居即菴慈覺禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-15
-    span:
-    - body
-    - 2573
-    - 2573
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-15, span: [body, 2573, 2573]}
   label: 靈隱嶽禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-16
-    span:
-    - body
-    - 2580
-    - 2580
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-16, span: [body, 2580, 2580]}
   label: 慶元府天童滅翁文禮禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-17
-    span:
-    - body
-    - 3361
-    - 3361
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-17, span: [body, 3361, 3361]}
   label: 常州華藏無得覺通禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-18
-    span:
-    - body
-    - 3431
-    - 3431
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-18, span: [body, 3431, 3431]}
   label: 慶元府雪竇大歇仲謙禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-19
-    span:
-    - body
-    - 3560
-    - 3560
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-19, span: [body, 3560, 3560]}
   label: 安吉州道場山運菴普巖禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-20
-    span:
-    - body
-    - 3605
-    - 3605
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-20, span: [body, 3605, 3605]}
   label: 鎮江府金山掩室善開禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-21
-    span:
-    - body
-    - 3655
-    - 3655
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-21, span: [body, 3655, 3655]}
   label: 溫州龍翔石巖希璉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-22
-    span:
-    - body
-    - 3741
-    - 3741
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-22, span: [body, 3741, 3741]}
   label: 台州瑞巖少室光睦禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-23
-    span:
-    - body
-    - 3783
-    - 3783
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-23, span: [body, 3783, 3783]}
   label: 北海心禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-24
-    span:
-    - body
-    - 3825
-    - 3825
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-24, span: [body, 3825, 3825]}
   label: 諾菴肇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-25
-    span:
-    - body
-    - 3866
-    - 3866
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-25, span: [body, 3866, 3866]}
   label: 臨安府淨慈谷源道禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-26
-    span:
-    - body
-    - 3911
-    - 3911
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-26, span: [body, 3911, 3911]}
   label: 秘監陸遊居士
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-27
-    span:
-    - body
-    - 3988
-    - 3988
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-27, span: [body, 3988, 3988]}
   label: 天童鏡禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-28
-    span:
-    - body
-    - 3995
-    - 3995
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-28, span: [body, 3995, 3995]}
   label: 杬州淨慈清溪沅禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-29
-    span:
-    - body
-    - 4073
-    - 4073
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-29, span: [body, 4073, 4073]}
   label: 薦福生禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-30
-    span:
-    - body
-    - 4080
-    - 4080
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-30, span: [body, 4080, 4080]}
   label: 臨安府徑山癡絕道沖禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-31
-    span:
-    - body
-    - 4755
-    - 4755
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-31, span: [body, 4755, 4755]}
   label: 隱靜柔禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-32
-    span:
-    - body
-    - 4762
-    - 4762
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-32, span: [body, 4762, 4762]}
   label: 雙杉元禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-33
-    span:
-    - body
-    - 4805
-    - 4805
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-33, span: [body, 4805, 4805]}
   label: 南嶽下二十世
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-34
-    span:
-    - body
-    - 4811
-    - 4811
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-34, span: [body, 4811, 4811]}
   label: 徑山範禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-35
-    span:
-    - body
-    - 4818
-    - 4818
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-35, span: [body, 4818, 4818]}
   label: 袁州仰山雪巖祖欽禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-36
-    span:
-    - body
-    - 5220
-    - 5220
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-36, span: [body, 5220, 5220]}
   label: 杭州淨慈斷橋妙倫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-37
-    span:
-    - body
-    - 5615
-    - 5615
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-37, span: [body, 5615, 5615]}
   label: 明州天童西巖惠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-38
-    span:
-    - body
-    - 5659
-    - 5659
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-38, span: [body, 5659, 5659]}
   label: 明州天童別山祖智禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-39
-    span:
-    - body
-    - 5895
-    - 5895
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-39, span: [body, 5895, 5895]}
   label: 月坡明禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-40
-    span:
-    - body
-    - 5952
-    - 5952
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-40, span: [body, 5952, 5952]}
   label: 環溪一禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-41
-    span:
-    - body
-    - 5980
-    - 5980
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-41, span: [body, 5980, 5980]}
   label: 希叟曇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-42
-    span:
-    - body
-    - 6044
-    - 6044
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-42, span: [body, 6044, 6044]}
   label: 杭州靈隱退耕寧禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-43
-    span:
-    - body
-    - 6126
-    - 6126
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-43, span: [body, 6126, 6126]}
   label: 靈隱薰禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-44
-    span:
-    - body
-    - 6133
-    - 6133
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-44, span: [body, 6133, 6133]}
   label: 杭州淨慈愚極惠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-45
-    span:
-    - body
-    - 6317
-    - 6317
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-45, span: [body, 6317, 6317]}
   label: 杭州中竺雪屋珂禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-46
-    span:
-    - body
-    - 6516
-    - 6516
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-46, span: [body, 6516, 6516]}
   label: 天童禮禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-47
-    span:
-    - body
-    - 6523
-    - 6523
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-47, span: [body, 6523, 6523]}
   label: 明州育王橫川如珙禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-48
-    span:
-    - body
-    - 6587
-    - 6587
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-48, span: [body, 6587, 6587]}
   label: 杭州淨慈石林行鞏禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-49
-    span:
-    - body
-    - 6811
-    - 6811
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-49, span: [body, 6811, 6811]}
   label: 華藏通禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-50
-    span:
-    - body
-    - 6818
-    - 6818
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-50, span: [body, 6818, 6818]}
   label: 杭州徑山虗舟普度禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-51
-    span:
-    - body
-    - 7053
-    - 7053
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-51, span: [body, 7053, 7053]}
   label: 雪竇謙禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-52
-    span:
-    - body
-    - 7060
-    - 7060
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-52, span: [body, 7060, 7060]}
   label: 平江府承天覺菴真禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-53
-    span:
-    - body
-    - 7136
-    - 7136
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-53, span: [body, 7136, 7136]}
   label: 道場巖禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-54
-    span:
-    - body
-    - 7143
-    - 7143
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-54, span: [body, 7143, 7143]}
   label: 臨安府徑山虗堂智愚禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-55
-    span:
-    - body
-    - 7381
-    - 7381
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-55, span: [body, 7381, 7381]}
   label: 杭州淨慈石帆衍禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-56
-    span:
-    - body
-    - 7430
-    - 7430
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-56, span: [body, 7430, 7430]}
   label: 金山開禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-57
-    span:
-    - body
-    - 7437
-    - 7437
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-57, span: [body, 7437, 7437]}
   label: 臨安府徑山石溪心月禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-58
-    span:
-    - body
-    - 7463
-    - 7463
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-58, span: [body, 7463, 7463]}
   label: 徑山冲禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-59
-    span:
-    - body
-    - 7470
-    - 7470
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-59, span: [body, 7470, 7470]}
   label: 杭州淨慈簡翁敬禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-60
-    span:
-    - body
-    - 7546
-    - 7546
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-60, span: [body, 7546, 7546]}
   label: 北山隆禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-61
-    span:
-    - body
-    - 7585
-    - 7585
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-61, span: [body, 7585, 7585]}
   label: 南嶽下二十一世
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-62
-    span:
-    - body
-    - 7592
-    - 7592
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-62, span: [body, 7592, 7592]}
   label: 仰山欽禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-63
-    span:
-    - body
-    - 7599
-    - 7599
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-63, span: [body, 7599, 7599]}
   label: 杭州西天目高峯原妙禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-64
-    span:
-    - body
-    - 8793
-    - 8793
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-64, span: [body, 8793, 8793]}
   label: 衡州靈雲鐵牛持定禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-65
-    span:
-    - body
-    - 9365
-    - 9365
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-65, span: [body, 9365, 9365]}
   label: 安吉州道場山及菴信禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-66
-    span:
-    - body
-    - 9575
-    - 9575
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-66, span: [body, 9575, 9575]}
   label: 匡山無極源禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-67
-    span:
-    - body
-    - 9681
-    - 9681
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-67, span: [body, 9681, 9681]}
   label: 淨慈倫禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-68
-    span:
-    - body
-    - 9688
-    - 9688
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-68, span: [body, 9688, 9688]}
   label: 台州瑞巖方山寶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-69
-    span:
-    - body
-    - 9722
-    - 9722
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-69, span: [body, 9722, 9722]}
   label: 絕象鑒禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-70
-    span:
-    - body
-    - 9763
-    - 9763
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-70, span: [body, 9763, 9763]}
   label: 竹屋簡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-71
-    span:
-    - body
-    - 9832
-    - 9832
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-71, span: [body, 9832, 9832]}
   label: 無學元禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-72
-    span:
-    - body
-    - 9839
-    - 9839
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-72, span: [body, 9839, 9839]}
   label: 月庭忠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-73
-    span:
-    - body
-    - 9879
-    - 9879
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-73, span: [body, 9879, 9879]}
   label: 育王珙禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-74
-    span:
-    - body
-    - 9886
-    - 9886
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-74, span: [body, 9886, 9886]}
   label: 台州紫籜山竺元道禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-75
-    span:
-    - body
-    - 9954
-    - 9954
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-75, span: [body, 9954, 9954]}
   label: 金陵保寧古林清茂禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-76
-    span:
-    - body
-    - 10421
-    - 10421
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-76, span: [body, 10421, 10421]}
   label: 淨慈鞏禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-77
-    span:
-    - body
-    - 10428
-    - 10428
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-77, span: [body, 10428, 10428]}
   label: 杭州靈隱東嶼德海禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-78
-    span:
-    - body
-    - 10460
-    - 10460
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-78, span: [body, 10460, 10460]}
   label: 嘉興府天寧竺雲景曇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-79
-    span:
-    - body
-    - 10955
-    - 10955
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-79, span: [body, 10955, 10955]}
   label: 徑山度禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-80
-    span:
-    - body
-    - 10962
-    - 10962
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-80, span: [body, 10962, 10962]}
   label: 杭州徑山虎巖淨伏禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-81
-    span:
-    - body
-    - 11229
-    - 11229
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-81, span: [body, 11229, 11229]}
   label: 徑山愚禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-82
-    span:
-    - body
-    - 11236
-    - 11236
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-82, span: [body, 11236, 11236]}
   label: 寶葉源禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-83
-    span:
-    - body
-    - 11275
-    - 11275
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-83, span: [body, 11275, 11275]}
   label: 閑極雲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-84
-    span:
-    - body
-    - 11317
-    - 11317
+  level: 4
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-84, span: [body, 11317, 11317]}
   label: 徑山月禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6q0013_X_003a-mulu-85
-    span:
-    - body
-    - 11324
-    - 11324
+  level: 3
+- ref: {seq: 6, marker_id: KR6q0013_X_003a-mulu-85, span: [body, 11324, 11324]}
   label: 南叟茙禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-juan-start
-    span:
-    - body
-    - 0
-    - 16134
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-juan-start, span: [body, 0, 16134]}
   label: 五燈會元續略卷第三下
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-1
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-1, span: [body, 14, 14]}
   label: 南嶽下二十二世
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-2
-    span:
-    - body
-    - 21
-    - 21
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-2, span: [body, 21, 21]}
   label: 高峰妙禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-3
-    span:
-    - body
-    - 28
-    - 28
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-3, span: [body, 28, 28]}
   label: 杭州天目中峰明本禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-4
-    span:
-    - body
-    - 1025
-    - 1025
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-4, span: [body, 1025, 1025]}
   label: 杭州天目正宗寺斷崖了義禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-5
-    span:
-    - body
-    - 1716
-    - 1716
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-5, span: [body, 1716, 1716]}
   label: 杭州天目山大覺寺布衲祖雍禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-6
-    span:
-    - body
-    - 1888
-    - 1888
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-6, span: [body, 1888, 1888]}
   label: 處州白雲空中以假禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-7
-    span:
-    - body
-    - 1963
-    - 1963
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-7, span: [body, 1963, 1963]}
   label: 靈雲定禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-8
-    span:
-    - body
-    - 1970
-    - 1970
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-8, span: [body, 1970, 1970]}
   label: 洪州般若絕學世誠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-9
-    span:
-    - body
-    - 2398
-    - 2398
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-9, span: [body, 2398, 2398]}
   label: 徑山陵禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-10
-    span:
-    - body
-    - 2405
-    - 2405
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-10, span: [body, 2405, 2405]}
   label: 金華府雲黃山寶林桐江紹大禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-11
-    span:
-    - body
-    - 2523
-    - 2523
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-11, span: [body, 2523, 2523]}
   label: 杭州徑山竺遠正源禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-12
-    span:
-    - body
-    - 2604
-    - 2604
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-12, span: [body, 2604, 2604]}
   label: 蘇州覺隱本誠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-13
-    span:
-    - body
-    - 2669
-    - 2669
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-13, span: [body, 2669, 2669]}
   label: 道場信禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-14
-    span:
-    - body
-    - 2676
-    - 2676
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-14, span: [body, 2676, 2676]}
   label: 嘉興府福源寺石屋清珙禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-15
-    span:
-    - body
-    - 3111
-    - 3111
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-15, span: [body, 3111, 3111]}
   label: 金華府聖羅山石門剛禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-16
-    span:
-    - body
-    - 3502
-    - 3502
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-16, span: [body, 3502, 3502]}
   label: 匡山源禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-17
-    span:
-    - body
-    - 3509
-    - 3509
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-17, span: [body, 3509, 3509]}
   label: 嘉興府海門天真惟則禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-18
-    span:
-    - body
-    - 3995
-    - 3995
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-18, span: [body, 3995, 3995]}
   label: 瑞巖寶禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-19
-    span:
-    - body
-    - 4002
-    - 4002
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-19, span: [body, 4002, 4002]}
   label: 天台華頂無見先覩禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-20
-    span:
-    - body
-    - 4094
-    - 4094
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-20, span: [body, 4094, 4094]}
   label: 高峯日禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-21
-    span:
-    - body
-    - 4101
-    - 4101
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-21, span: [body, 4101, 4101]}
   label: 日本國兜率院夢窓疎石國師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-22
-    span:
-    - body
-    - 4433
-    - 4433
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-22, span: [body, 4433, 4433]}
   label: 紫籜道禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-23
-    span:
-    - body
-    - 4440
-    - 4440
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-23, span: [body, 4440, 4440]}
   label: 杭州徑山大宗興禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-24
-    span:
-    - body
-    - 4471
-    - 4471
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-24, span: [body, 4471, 4471]}
   label: 台州瑞巖恕中無慍禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-25
-    span:
-    - body
-    - 4953
-    - 4953
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-25, span: [body, 4953, 4953]}
   label: 慶元府天童了堂一禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-26
-    span:
-    - body
-    - 5498
-    - 5498
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-26, span: [body, 5498, 5498]}
   label: 保寧茂禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-27
-    span:
-    - body
-    - 5505
-    - 5505
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-27, span: [body, 5505, 5505]}
   label: 嘉興府本覺南堂清欲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-28
-    span:
-    - body
-    - 6122
-    - 6122
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-28, span: [body, 6122, 6122]}
   label: 明州瑞雲清涼寺實菴茂禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-29
-    span:
-    - body
-    - 6344
-    - 6344
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-29, span: [body, 6344, 6344]}
   label: 靈隱海禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-30
-    span:
-    - body
-    - 6351
-    - 6351
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-30, span: [body, 6351, 6351]}
   label: 杭州徑山月林鏡禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-31
-    span:
-    - body
-    - 6422
-    - 6422
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-31, span: [body, 6422, 6422]}
   label: 建寧府斗峯大圭正璋禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-32
-    span:
-    - body
-    - 6700
-    - 6700
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-32, span: [body, 6700, 6700]}
   label: 明州育王大千慧炤禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-33
-    span:
-    - body
-    - 6939
-    - 6939
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-33, span: [body, 6939, 6939]}
   label: 天寧曇禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-34
-    span:
-    - body
-    - 6946
-    - 6946
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-34, span: [body, 6946, 6946]}
   label: 三空居士
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-35
-    span:
-    - body
-    - 7067
-    - 7067
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-35, span: [body, 7067, 7067]}
   label: 玉山珍禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-36
-    span:
-    - body
-    - 7074
-    - 7074
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-36, span: [body, 7074, 7074]}
   label: 金陵蔣山曇芳忠禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-37
-    span:
-    - body
-    - 7192
-    - 7192
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-37, span: [body, 7192, 7192]}
   label: 徑山伏禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-38
-    span:
-    - body
-    - 7199
-    - 7199
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-38, span: [body, 7199, 7199]}
   label: 杭州徑山南楚悅禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-39
-    span:
-    - body
-    - 7278
-    - 7278
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-39, span: [body, 7278, 7278]}
   label: 天童坦禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-40
-    span:
-    - body
-    - 7285
-    - 7285
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-40, span: [body, 7285, 7285]}
   label: 南京天界孚中懷信禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-41
-    span:
-    - body
-    - 7495
-    - 7495
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-41, span: [body, 7495, 7495]}
   label: 南嶽下二十三世
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-42
-    span:
-    - body
-    - 7502
-    - 7502
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-42, span: [body, 7502, 7502]}
   label: 中峯本禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-43
-    span:
-    - body
-    - 7509
-    - 7509
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-43, span: [body, 7509, 7509]}
   label: 婺州伏龍山千巖元長禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-44
-    span:
-    - body
-    - 8211
-    - 8211
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-44, span: [body, 8211, 8211]}
   label: 蘇州獅子林天如惟則禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-45
-    span:
-    - body
-    - 8708
-    - 8708
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-45, span: [body, 8708, 8708]}
   label: 日本國相州建長禪寺古先印原禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-46
-    span:
-    - body
-    - 9038
-    - 9038
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-46, span: [body, 9038, 9038]}
   label: 般若誠禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-47
-    span:
-    - body
-    - 9045
-    - 9045
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-47, span: [body, 9045, 9045]}
   label: 建寧府高仰山古梅正友禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-48
-    span:
-    - body
-    - 9281
-    - 9281
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-48, span: [body, 9281, 9281]}
   label: 平山林禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-49
-    span:
-    - body
-    - 9288
-    - 9288
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-49, span: [body, 9288, 9288]}
   label: 杭州止菴德祥禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-50
-    span:
-    - body
-    - 9319
-    - 9319
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-50, span: [body, 9319, 9319]}
   label: 智者義禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-51
-    span:
-    - body
-    - 9326
-    - 9326
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-51, span: [body, 9326, 9326]}
   label: 杭州淨慈德隱普仁禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-52
-    span:
-    - body
-    - 9426
-    - 9426
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-52, span: [body, 9426, 9426]}
   label: 海門則禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-53
-    span:
-    - body
-    - 9433
-    - 9433
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-53, span: [body, 9433, 9433]}
   label: 湖州辨山白蓮寺嬾雲智安禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-54
-    span:
-    - body
-    - 9576
-    - 9576
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-54, span: [body, 9576, 9576]}
   label: 華頂覩禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-55
-    span:
-    - body
-    - 9583
-    - 9583
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-55, span: [body, 9583, 9583]}
   label: 處州福林院白雲智度禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-56
-    span:
-    - body
-    - 9746
-    - 9746
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-56, span: [body, 9746, 9746]}
   label: 別源源禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-57
-    span:
-    - body
-    - 9753
-    - 9753
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-57, span: [body, 9753, 9753]}
   label: 明州天童元明原良禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-58
-    span:
-    - body
-    - 9877
-    - 9877
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-58, span: [body, 9877, 9877]}
   label: 天童一禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-59
-    span:
-    - body
-    - 9884
-    - 9884
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-59, span: [body, 9884, 9884]}
   label: 撫州雲居呆菴普莊禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-60
-    span:
-    - body
-    - 10751
-    - 10751
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-60, span: [body, 10751, 10751]}
   label: 徑山悅禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-61
-    span:
-    - body
-    - 10758
-    - 10758
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-61, span: [body, 10758, 10758]}
   label: 杭州靈隱見心來復禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-62
-    span:
-    - body
-    - 11013
-    - 11013
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-62, span: [body, 11013, 11013]}
   label: 靈隱明禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-63
-    span:
-    - body
-    - 11020
-    - 11020
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-63, span: [body, 11020, 11020]}
   label: 杭州淨慈無旨可授禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-64
-    span:
-    - body
-    - 11118
-    - 11118
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-64, span: [body, 11118, 11118]}
   label: 南嶽下二十四世
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-65
-    span:
-    - body
-    - 11125
-    - 11125
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-65, span: [body, 11125, 11125]}
   label: 伏龍長禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-66
-    span:
-    - body
-    - 11132
-    - 11132
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-66, span: [body, 11132, 11132]}
   label: 蘇州鄧尉山萬峯時蔚禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-67
-    span:
-    - body
-    - 11644
-    - 11644
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-67, span: [body, 11644, 11644]}
   label: 松江府松隱唯菴德然禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-68
-    span:
-    - body
-    - 11986
-    - 11986
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-68, span: [body, 11986, 11986]}
   label: 杭州天龍無用守貴禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-69
-    span:
-    - body
-    - 12074
-    - 12074
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-69, span: [body, 12074, 12074]}
   label: 金華府花山明叟昌菴主
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-70
-    span:
-    - body
-    - 12108
-    - 12108
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-70, span: [body, 12108, 12108]}
   label: 白蓮安禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-71
-    span:
-    - body
-    - 12115
-    - 12115
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-71, span: [body, 12115, 12115]}
   label: 杭州正傳院空谷隆景禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-72
-    span:
-    - body
-    - 12651
-    - 12651
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-72, span: [body, 12651, 12651]}
   label: 福林度禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-73
-    span:
-    - body
-    - 12658
-    - 12658
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-73, span: [body, 12658, 12658]}
   label: 太平府繁昌八峯山古拙俊禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-74
-    span:
-    - body
-    - 12747
-    - 12747
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-74, span: [body, 12747, 12747]}
   label: 南嶽下二十五世
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-75
-    span:
-    - body
-    - 12754
-    - 12754
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-75, span: [body, 12754, 12754]}
   label: 鄧尉蔚禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-76
-    span:
-    - body
-    - 12761
-    - 12761
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-76, span: [body, 12761, 12761]}
   label: 蘇州鄧尉山寶藏普持禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-77
-    span:
-    - body
-    - 12845
-    - 12845
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-77, span: [body, 12845, 12845]}
   label: 蘇州鄧尉山果林禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-78
-    span:
-    - body
-    - 12896
-    - 12896
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-78, span: [body, 12896, 12896]}
   label: 武昌府九峯無念勝學禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-79
-    span:
-    - body
-    - 13170
-    - 13170
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-79, span: [body, 13170, 13170]}
   label: 繁昌俊禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-80
-    span:
-    - body
-    - 13177
-    - 13177
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-80, span: [body, 13177, 13177]}
   label: 普州東林無際悟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-81
-    span:
-    - body
-    - 13462
-    - 13462
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-81, span: [body, 13462, 13462]}
   label: 何密菴居士法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-82
-    span:
-    - body
-    - 13469
-    - 13469
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-82, span: [body, 13469, 13469]}
   label: 揚州素菴田大士
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-83
-    span:
-    - body
-    - 13566
-    - 13566
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-83, span: [body, 13566, 13566]}
   label: 南嶽下二十六世
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-84
-    span:
-    - body
-    - 13573
-    - 13573
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-84, span: [body, 13573, 13573]}
   label: 鄧尉持禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-85
-    span:
-    - body
-    - 13580
-    - 13580
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-85, span: [body, 13580, 13580]}
   label: 杭州東明虗白慧旵禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-86
-    span:
-    - body
-    - 13949
-    - 13949
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-86, span: [body, 13949, 13949]}
   label: 壽昌來禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-87
-    span:
-    - body
-    - 13956
-    - 13956
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-87, span: [body, 13956, 13956]}
   label: 建寧府天界山雪骨會中禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-88
-    span:
-    - body
-    - 14093
-    - 14093
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-88, span: [body, 14093, 14093]}
   label: 東林悟禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-89
-    span:
-    - body
-    - 14100
-    - 14100
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-89, span: [body, 14100, 14100]}
   label: 成都府東山天成寺楚山紹琦禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-90
-    span:
-    - body
-    - 14979
-    - 14979
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-90, span: [body, 14979, 14979]}
   label: 太平府八峯山廣善寶月潭禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-91
-    span:
-    - body
-    - 15185
-    - 15185
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-91, span: [body, 15185, 15185]}
   label: 南京太崗月溪澄禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-92
-    span:
-    - body
-    - 15218
-    - 15218
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-92, span: [body, 15218, 15218]}
   label: 伏牛山物外圓信禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-93
-    span:
-    - body
-    - 15271
-    - 15271
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-93, span: [body, 15271, 15271]}
   label: 重慶府西禪雪峯瑞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-94
-    span:
-    - body
-    - 15382
-    - 15382
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-94, span: [body, 15382, 15382]}
   label: 古庭善堅禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-95
-    span:
-    - body
-    - 15676
-    - 15676
+  level: 4
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-95, span: [body, 15676, 15676]}
   label: 田素菴大士法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0013_X_003b-mulu-96
-    span:
-    - body
-    - 15683
-    - 15683
+  level: 3
+- ref: {seq: 7, marker_id: KR6q0013_X_003b-mulu-96, span: [body, 15683, 15683]}
   label: 佛跡󰬇菴真禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-juan-start
-    span:
-    - body
-    - 0
-    - 11808
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-juan-start, span: [body, 0, 11808]}
   label: 五燈會元續略卷第四上
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-1
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-1, span: [body, 14, 14]}
   label: 南嶽下二十七世
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-2
-    span:
-    - body
-    - 21
-    - 21
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-2, span: [body, 21, 21]}
   label: 東明旵禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-3
-    span:
-    - body
-    - 28
-    - 28
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-3, span: [body, 28, 28]}
   label: 湖州東明海舟普慈禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-4
-    span:
-    - body
-    - 697
-    - 697
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-4, span: [body, 697, 697]}
   label: 天界中禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-5
-    span:
-    - body
-    - 704
-    - 704
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-5, span: [body, 704, 704]}
   label: 邵武府君峰大闡慧通禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-6
-    span:
-    - body
-    - 1067
-    - 1067
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-6, span: [body, 1067, 1067]}
   label: 天成琦禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-7
-    span:
-    - body
-    - 1074
-    - 1074
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-7, span: [body, 1074, 1074]}
   label: 𣵠州金山寶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-8
-    span:
-    - body
-    - 1317
-    - 1317
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-8, span: [body, 1317, 1317]}
   label: 唐安湛淵奫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-9
-    span:
-    - body
-    - 1487
-    - 1487
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-9, span: [body, 1487, 1487]}
   label: 太原府海雲深禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-10
-    span:
-    - body
-    - 1660
-    - 1660
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-10, span: [body, 1660, 1660]}
   label: 古渝濟川洪禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-11
-    span:
-    - body
-    - 1862
-    - 1862
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-11, span: [body, 1862, 1862]}
   label: 襄陽府大雲興禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-12
-    span:
-    - body
-    - 1981
-    - 1981
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-12, span: [body, 1981, 1981]}
   label: 石經海珠祖意禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-13
-    span:
-    - body
-    - 2204
-    - 2204
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-13, span: [body, 2204, 2204]}
   label: 長松大心真源禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-14
-    span:
-    - body
-    - 2653
-    - 2653
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-14, span: [body, 2653, 2653]}
   label: 松藩大悲寺崇善一天智中國師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-15
-    span:
-    - body
-    - 2822
-    - 2822
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-15, span: [body, 2822, 2822]}
   label: 中溪隱山昌雲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-16
-    span:
-    - body
-    - 3007
-    - 3007
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-16, span: [body, 3007, 3007]}
   label: 石經豁堂祖󱚉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-17
-    span:
-    - body
-    - 3337
-    - 3337
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-17, span: [body, 3337, 3337]}
   label: 三池月光常慧禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-18
-    span:
-    - body
-    - 3743
-    - 3743
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-18, span: [body, 3743, 3743]}
   label: 翠薇悟空真空禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-19
-    span:
-    - body
-    - 3860
-    - 3860
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-19, span: [body, 3860, 3860]}
   label: 陝府玉峯如琳禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-20
-    span:
-    - body
-    - 4025
-    - 4025
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-20, span: [body, 4025, 4025]}
   label: 天成古音韶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-21
-    span:
-    - body
-    - 4325
-    - 4325
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-21, span: [body, 4325, 4325]}
   label: 南京香巖古溪覺澄禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-22
-    span:
-    - body
-    - 4751
-    - 4751
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-22, span: [body, 4751, 4751]}
   label: 珪菴祖玠侍者
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-23
-    span:
-    - body
-    - 5607
-    - 5607
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-23, span: [body, 5607, 5607]}
   label: 廣善潭禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-24
-    span:
-    - body
-    - 5614
-    - 5614
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-24, span: [body, 5614, 5614]}
   label: 南京崇福寺大慧覺華禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-25
-    span:
-    - body
-    - 5806
-    - 5806
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-25, span: [body, 5806, 5806]}
   label: 太崗澄禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-26
-    span:
-    - body
-    - 5813
-    - 5813
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-26, span: [body, 5813, 5813]}
   label: 杭州天真寺毒峯本善禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-27
-    span:
-    - body
-    - 6335
-    - 6335
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-27, span: [body, 6335, 6335]}
   label: 代州五臺普濟寺孤月淨澄禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-28
-    span:
-    - body
-    - 6638
-    - 6638
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-28, span: [body, 6638, 6638]}
   label: 夷峯寧禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-29
-    span:
-    - body
-    - 6667
-    - 6667
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-29, span: [body, 6667, 6667]}
   label: 西禪瑞禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-30
-    span:
-    - body
-    - 6674
-    - 6674
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-30, span: [body, 6674, 6674]}
   label: 棠城寶文洪印禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-31
-    span:
-    - body
-    - 6976
-    - 6976
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-31, span: [body, 6976, 6976]}
   label: 南嶽下二十八世
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-32
-    span:
-    - body
-    - 6983
-    - 6983
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-32, span: [body, 6983, 6983]}
   label: 東明慈禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-33
-    span:
-    - body
-    - 6990
-    - 6990
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-33, span: [body, 6990, 6990]}
   label: 南京寶峯明瑄禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-34
-    span:
-    - body
-    - 7408
-    - 7408
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-34, span: [body, 7408, 7408]}
   label: 君峰通禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-35
-    span:
-    - body
-    - 7415
-    - 7415
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-35, span: [body, 7415, 7415]}
   label: 邵武府君峰清祥上座
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-36
-    span:
-    - body
-    - 7649
-    - 7649
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-36, span: [body, 7649, 7649]}
   label: 天寧宣禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-37
-    span:
-    - body
-    - 7656
-    - 7656
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-37, span: [body, 7656, 7656]}
   label: 杭州徑山天才英禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-38
-    span:
-    - body
-    - 7710
-    - 7710
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-38, span: [body, 7710, 7710]}
   label: 東方󱚉禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-39
-    span:
-    - body
-    - 7716
-    - 7716
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-39, span: [body, 7716, 7716]}
   label: 南京碧峯寺天通顯禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-40
-    span:
-    - body
-    - 8068
-    - 8068
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-40, span: [body, 8068, 8068]}
   label: 夷峰寧禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-41
-    span:
-    - body
-    - 8075
-    - 8075
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-41, span: [body, 8075, 8075]}
   label: 杭州天目寶芳進禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-42
-    span:
-    - body
-    - 8108
-    - 8108
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-42, span: [body, 8108, 8108]}
   label: 南嶽下二十九世
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-43
-    span:
-    - body
-    - 8115
-    - 8115
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-43, span: [body, 8115, 8115]}
   label: 寶峯瑄禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-44
-    span:
-    - body
-    - 8122
-    - 8122
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-44, span: [body, 8122, 8122]}
   label: 天奇本瑞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-45
-    span:
-    - body
-    - 8622
-    - 8622
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-45, span: [body, 8622, 8622]}
   label: 吉菴祚禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-46
-    span:
-    - body
-    - 8629
-    - 8629
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-46, span: [body, 8629, 8629]}
   label: 嘉興府天寧法舟道濟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-47
-    span:
-    - body
-    - 9317
-    - 9317
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-47, span: [body, 9317, 9317]}
   label: 碧峰顯禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-48
-    span:
-    - body
-    - 9324
-    - 9324
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-48, span: [body, 9324, 9324]}
   label: 湖州天池玉芝菴月泉法聚禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-49
-    span:
-    - body
-    - 9640
-    - 9640
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-49, span: [body, 9640, 9640]}
   label: 金臺覺禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-50
-    span:
-    - body
-    - 9647
-    - 9647
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-50, span: [body, 9647, 9647]}
   label: 杭州徑山萬松慧林禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-51
-    span:
-    - body
-    - 9739
-    - 9739
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-51, span: [body, 9739, 9739]}
   label: 天目進禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-52
-    span:
-    - body
-    - 9746
-    - 9746
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-52, span: [body, 9746, 9746]}
   label: 野翁曉禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-53
-    span:
-    - body
-    - 9817
-    - 9817
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-53, span: [body, 9817, 9817]}
   label: 壽堂松禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-54
-    span:
-    - body
-    - 9824
-    - 9824
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-54, span: [body, 9824, 9824]}
   label: 建寧府斗峯古音淨琴禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-55
-    span:
-    - body
-    - 9982
-    - 9982
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-55, span: [body, 9982, 9982]}
   label: 南嶽下三十世
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-56
-    span:
-    - body
-    - 9988
-    - 9988
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-56, span: [body, 9988, 9988]}
   label: 天奇瑞禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-57
-    span:
-    - body
-    - 9995
-    - 9995
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-57, span: [body, 9995, 9995]}
   label: 隨州關子嶺龍泉寺無聞明聰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-58
-    span:
-    - body
-    - 10293
-    - 10293
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-58, span: [body, 10293, 10293]}
   label: 淨菴素禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-59
-    span:
-    - body
-    - 10300
-    - 10300
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-59, span: [body, 10300, 10300]}
   label: 襄陽府大覺圓禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-60
-    span:
-    - body
-    - 10450
-    - 10450
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-60, span: [body, 10450, 10450]}
   label: 天寧濟禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-61
-    span:
-    - body
-    - 10457
-    - 10457
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-61, span: [body, 10457, 10457]}
   label: 嘉興府胥山雲谷法會禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-62
-    span:
-    - body
-    - 10551
-    - 10551
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-62, span: [body, 10551, 10551]}
   label: 嘉興府精嚴寺冬谿方澤禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-63
-    span:
-    - body
-    - 10754
-    - 10754
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-63, span: [body, 10754, 10754]}
   label: 野翁曉禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-64
-    span:
-    - body
-    - 10761
-    - 10761
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-64, span: [body, 10761, 10761]}
   label: 嘉興府敬畏菴無趣如空禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-65
-    span:
-    - body
-    - 11395
-    - 11395
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-65, span: [body, 11395, 11395]}
   label: 石門海禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-66
-    span:
-    - body
-    - 11402
-    - 11402
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-66, span: [body, 11402, 11402]}
   label: 隨州七尖峯大體宗隆禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-67
-    span:
-    - body
-    - 11737
-    - 11737
+  level: 4
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-67, span: [body, 11737, 11737]}
   label: 斗峰琴禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0013_X_004a-mulu-68
-    span:
-    - body
-    - 11744
-    - 11744
+  level: 3
+- ref: {seq: 8, marker_id: KR6q0013_X_004a-mulu-68, span: [body, 11744, 11744]}
   label: 建寧府斗峰天真道覺禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-juan-start
-    span:
-    - body
-    - 0
-    - 18567
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-juan-start, span: [body, 0, 18567]}
   label: 五燈會元續略卷第四下
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-1
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-1, span: [body, 14, 14]}
   label: 南嶽下三十一世
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-2
-    span:
-    - body
-    - 21
-    - 21
+  level: 2
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-2, span: [body, 21, 21]}
   label: 龍泉聰禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-3
-    span:
-    - body
-    - 28
-    - 28
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-3, span: [body, 28, 28]}
   label: 北京笑巖月心德寶禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-4
-    span:
-    - body
-    - 1023
-    - 1023
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-4, span: [body, 1023, 1023]}
   label: 大川洪禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-5
-    span:
-    - body
-    - 1030
-    - 1030
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-5, span: [body, 1030, 1030]}
   label: 代州五臺龍樹菴寶印禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-6
-    span:
-    - body
-    - 1068
-    - 1068
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-6, span: [body, 1068, 1068]}
   label: 楚峰禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-7
-    span:
-    - body
-    - 1136
-    - 1136
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-7, span: [body, 1136, 1136]}
   label: 玉堂和尚
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-8
-    span:
-    - body
-    - 1162
-    - 1162
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-8, span: [body, 1162, 1162]}
   label: 敬畏空禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-9
-    span:
-    - body
-    - 1169
-    - 1169
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-9, span: [body, 1169, 1169]}
   label: 蘇州車溪無幻性冲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-10
-    span:
-    - body
-    - 1770
-    - 1770
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-10, span: [body, 1770, 1770]}
   label: 南嶽下三十二世
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-11
-    span:
-    - body
-    - 1777
-    - 1777
+  level: 2
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-11, span: [body, 1777, 1777]}
   label: 笑巖寶禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-12
-    span:
-    - body
-    - 1784
-    - 1784
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-12, span: [body, 1784, 1784]}
   label: 常州龍池幻有正傳禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-13
-    span:
-    - body
-    - 2369
-    - 2369
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-13, span: [body, 2369, 2369]}
   label: 代州東臺瑞峰和尚
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-14
-    span:
-    - body
-    - 2507
-    - 2507
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-14, span: [body, 2507, 2507]}
   label: 高陽靈谷曇芝禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-15
-    span:
-    - body
-    - 2561
-    - 2561
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-15, span: [body, 2561, 2561]}
   label: 車溪冲禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-16
-    span:
-    - body
-    - 2568
-    - 2568
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-16, span: [body, 2568, 2568]}
   label: 嘉興府興善寺南明慧廣禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-17
-    span:
-    - body
-    - 2789
-    - 2789
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-17, span: [body, 2789, 2789]}
   label: 南嶽下三十三世
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-18
-    span:
-    - body
-    - 2796
-    - 2796
+  level: 2
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-18, span: [body, 2796, 2796]}
   label: 龍池傳禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-19
-    span:
-    - body
-    - 2803
-    - 2803
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-19, span: [body, 2803, 2803]}
   label: 寧波府天童密雲圓悟禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-20
-    span:
-    - body
-    - 4333
-    - 4333
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-20, span: [body, 4333, 4333]}
   label: 常州磬山天隱圓修禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-21
-    span:
-    - body
-    - 5132
-    - 5132
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-21, span: [body, 5132, 5132]}
   label: 湖州淨名菴抱撲大蓮禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-22
-    span:
-    - body
-    - 5495
-    - 5495
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-22, span: [body, 5495, 5495]}
   label: 徑山語風菴雪嶠圓信禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-23
-    span:
-    - body
-    - 6361
-    - 6361
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-23, span: [body, 6361, 6361]}
   label: 興善廣禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-24
-    span:
-    - body
-    - 6368
-    - 6368
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-24, span: [body, 6368, 6368]}
   label: 建寧府普明鴛湖妙用禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-25
-    span:
-    - body
-    - 7037
-    - 7037
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-25, span: [body, 7037, 7037]}
   label: 南嶽下三十四世
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-26
-    span:
-    - body
-    - 7044
-    - 7044
+  level: 2
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-26, span: [body, 7044, 7044]}
   label: 天童悟禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-27
-    span:
-    - body
-    - 7051
-    - 7051
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-27, span: [body, 7051, 7051]}
   label: 五峯如學禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-28
-    span:
-    - body
-    - 7199
-    - 7199
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-28, span: [body, 7199, 7199]}
   label: 蘇州鄧尉山漢月法藏禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-29
-    span:
-    - body
-    - 8083
-    - 8083
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-29, span: [body, 8083, 8083]}
   label: 破山海明禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-30
-    span:
-    - body
-    - 8530
-    - 8530
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-30, span: [body, 8530, 8530]}
   label: 寧波府天童費隱通容禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-31
-    span:
-    - body
-    - 9674
-    - 9674
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-31, span: [body, 9674, 9674]}
   label: 嘉興府金粟石車通乘禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-32
-    span:
-    - body
-    - 10609
-    - 10609
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-32, span: [body, 10609, 10609]}
   label: 贑州寶華朝宗通忍禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-33
-    span:
-    - body
-    - 11616
-    - 11616
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-33, span: [body, 11616, 11616]}
   label: 常州龍池萬如通微禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-34
-    span:
-    - body
-    - 12287
-    - 12287
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-34, span: [body, 12287, 12287]}
   label: 寧波府天童寺山翁道忞禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-35
-    span:
-    - body
-    - 13692
-    - 13692
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-35, span: [body, 13692, 13692]}
   label: 寧波府雪竇石奇通雲禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-36
-    span:
-    - body
-    - 14341
-    - 14341
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-36, span: [body, 14341, 14341]}
   label: 嘉興府古南牧雲通門禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-37
-    span:
-    - body
-    - 15096
-    - 15096
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-37, span: [body, 15096, 15096]}
   label: 蘇州報恩寺浮石通󳮜禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-38
-    span:
-    - body
-    - 15708
-    - 15708
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-38, span: [body, 15708, 15708]}
   label: 台州通玄林野通奇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-39
-    span:
-    - body
-    - 16285
-    - 16285
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-39, span: [body, 16285, 16285]}
   label: 磬山修禪師法嗣
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-40
-    span:
-    - body
-    - 16292
-    - 16292
+  level: 3
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-40, span: [body, 16292, 16292]}
   label: 鎮江府夾山林皐本豫禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-41
-    span:
-    - body
-    - 17065
-    - 17065
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-41, span: [body, 17065, 17065]}
   label: 湖州報恩玉林通琇禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-42
-    span:
-    - body
-    - 17643
-    - 17643
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-42, span: [body, 17643, 17643]}
   label: 杭州理安箬菴通問禪師
   type: mulu
-  level: 1
-- ref:
-    seq: 9
-    marker_id: KR6q0013_X_004b-mulu-43
-    span:
-    - body
-    - 18462
-    - 18462
+  level: 4
+- ref: {seq: 9, marker_id: KR6q0013_X_004b-mulu-43, span: [body, 18462, 18462]}
   label: 南嶽隱身巖山茨通際禪師
   type: mulu
-  level: 1
-hash: sha256:da1bcd9a61982497abdb6bcd5aaedac8fc41939d510d3a57b3fa8609624fe22e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+  level: 4
+hash: sha256:43ec7877603f7c5cf16e6c262085c9662187d3a84e8ee32dbbf77c0f0133d6e8
